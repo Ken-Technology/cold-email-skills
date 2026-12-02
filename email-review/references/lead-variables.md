@@ -42,7 +42,8 @@ The lint accepts all 38 names, but most of them are not safe in a sent email.
 **Never use:** detail fields most lists do not carry, and legacy aliases sending tools do not map. A sequence that uses any of these sends broken merges.
 - `{lastJobTitle}`, `{lastJobDescription}`, `{employmentType}`, `{employmentLocation}`, `{skills}`, `{education}`
 - `{companyEmployeeCount}`, `{companySpecialities}`, `{companyCrunchbaseUrl}`
-- the legacy aliases `{name}`, `{companyName}`, `{role}`, `{website}`, `{city}`, `{state}`, `{country}`
+- the legacy aliases `{name}`, `{companyName}`, `{role}`, `{website}`, `{city}`, `{state}`
+- `{country}`
 
 **Often empty:** they fill from the contact record at send, and most contacts lack the field, so the merge comes out blank and leaves a broken sentence. **email-review** flags them as rendering blank.
 - `{fullName}`, `{location}`, `{headline}`, `{industry}`, `{summary}`
