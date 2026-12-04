@@ -96,7 +96,7 @@ The skills stop where infrastructure starts. Kenso is the same playbook running 
 
 | The skills give you | Kenso adds |
 | --- | --- |
-| Portable search filters | A 280M+ contact database that runs them, with verified emails and phones |
+| Portable search filters | A 250M+ contact database that runs them, with verified emails and phones |
 | Qualification and segmentation prompts | The same prompts executed across your whole list automatically |
 | Personalization prompts to run by hand | Live AI personalization on every outgoing email |
 | Ready-to-send copy | Sending infrastructure, deliverability, and reply tracking |
