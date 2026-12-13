@@ -143,6 +143,7 @@ The test sits under `### Sequence Tests` in the segment's strategy section, so i
 - **Hypothesis**: [why B might outperform A]
 - **Primary Metric**: [Reply rate / Positive reply rate / Click rate]
 - **Affected Emails**: [e.g. "Email 1 only", "All emails", "Emails 2-3"]
+- **Sample**: [baseline rate, smallest lift worth acting on, replies and sends each variant needs (see Sample Size)]
 
 **Implementation for email-copywriting:**
 [Clear instructions for writing each variant]
@@ -173,10 +174,9 @@ The test sits under `### Sequence Tests` in the segment's strategy section, so i
    - YES: Skip tests (establish baseline)
    - NO: Consider tests if hypothesis exists
 
-4. **What is the expected TAM?**
-   - < 2,000: Skip tests (not enough volume)
-   - 2,000-5,000: One simple test max
-   - 5,000+: One test recommended if hypothesis exists
+4. **Can the segment reach the sample?** (see Sample Size)
+   - Contacts in the segment at least 2 × the sends per variant the test needs: one test
+   - Fewer: Skip tests (the test can only come back inconclusive, or crown noise)
 
 5. **Do you have a clear hypothesis?**
    - YES with reasoning: Propose test
@@ -189,11 +189,11 @@ Plan exists?
   ├── NO → Skip tests (first campaign needs baseline)
   └── YES → What macro variable?
               ├── ICP → Skip tests (isolate ICP performance)
-              └── Angle/Magnet → TAM check?
-                                  ├── < 2,000 → Skip tests
-                                  └── 2,000+ → Clear hypothesis?
-                                                ├── NO → Skip tests
-                                                └── YES → Propose 1 test
+              └── Angle/Magnet → Segment reaches the sample?
+                                  ├── NO → Skip tests
+                                  └── YES → Clear hypothesis?
+                                             ├── NO → Skip tests
+                                             └── YES → Propose 1 test
 ```
 
 ## Integration with Downstream Skills
@@ -268,32 +268,56 @@ Why: Testing whether low-commitment ("Curious?") or direct ("Worth 15 min?") CTA
 - No reasoning for why one might outperform
 - Testing for testing's sake
 
-### Testing with Low TAM
+### Testing Below the Sample
 
-**BAD:** Campaign targets 1,500 contacts, split 50/50 = 750 per variant
-- Not enough volume for meaningful results
+**BAD:** Segment has 5,000 contacts, split 50/50 = 2,500 per variant, at a 1% reply rate, to test subject line format
+- About 25 replies per variant: enough to see a doubling and nothing smaller
+- A +30% lift needs about 20,000 sends per variant at that rate
 - Noise will overwhelm signal
+
+## Sample Size
+
+Size a test by replies, not sends. At cold email reply rates a few hundred sends per variant hold a reply or two, and any gap between two variants that small is noise. "Replies" here means the primary metric's events, counted as distinct contacts: replies, interested replies or clicks.
+
+1. **Baseline rate**: the primary metric's rate on the client's earlier campaigns to a similar audience. With no earlier campaign there is no baseline: skip the test.
+2. **Smallest lift worth acting on**: choose it before launch, and plan for the lift you honestly expect. One copy change rarely doubles replies.
+3. **Replies the control variant needs** to show that lift (80% power, 5% two-sided), and the sends that takes: **sends per variant = replies needed / baseline rate**.
+
+| Lift to detect | Control replies needed | Sends per variant at a 1% rate | At a 0.2% rate |
+|----------------|------------------------|--------------------------------|----------------|
+| 2x (+100%) | 25 | 2,500 | 12,500 |
+| +50% | 80 | 8,000 | 40,000 |
+| +30% | 200 | 20,000 | 100,000 |
+| +20% | 430 | 43,000 | 215,000 |
+
+For another lift L (0.3 for +30%), replies needed ≈ 8 × (2 + L) / L².
+
+4. **Minimum**: 25 replies expected in the control variant, whatever the lift. Below that not even a doubling can show.
+5. **Write it down** in the test's `**Sample**` line before launch: baseline rate, lift, replies and sends per variant. The segment needs at least twice those sends.
+
+Interested replies run far below all replies, so a test judged on positive reply rate needs several times the sends of one judged on reply rate.
 
 ## Evaluation Guidelines
 
-After running the test:
+Read the test once, when it reaches its planned sample:
 
-1. **Wait for sufficient volume** (minimum 500 sends per variant)
+1. **Wait for the planned sample** - both variants sent their planned sends and the sequence finished for those contacts, so late replies count. Do not stop early because one variant looks ahead, and do not extend a test that came back inconclusive: reading as you go turns noise into winners.
 2. **Check the replies first** - read their classification (interested replies filed wrong skew the result) and check bounces (a variant whose sends bounced did not get a fair test)
-3. **Compare primary metric** between variants
-4. **Check for statistical significance** (at least 10% relative difference)
-5. **Document learnings** in `improvement-log.md` in the campaign folder
-6. **Apply winner** to future campaigns (or run follow-up test)
+3. **Compare primary metric** between variants, with the counts next to each rate: "B: 31 replies of 2,540 sends, A: 24 of 2,515"
+4. **Check significance** - with an even split, the gap is real (5% two-sided) only when the difference in replies is at least 2 × the square root of their sum. 40 against 62 holds: 22 is more than 2 × √102 ≈ 20. 24 against 31 does not: 7 is less than 2 × √55 ≈ 15, though B has 29% more replies. A relative gap alone proves nothing.
+5. **Call it inconclusive when it does not hold** - a valid result, not a failure: no difference big enough to see at this size. Keep the control.
+6. **Document learnings** in `improvement-log.md` in the campaign folder
+7. **Apply a winner** to future campaigns only when it held; after an inconclusive test, test a bolder change instead
 
 ### Success Criteria Template
 
 ```markdown
 **Test Results: [Test Name]**
-- Variant A: [metric value]
-- Variant B: [metric value]
-- Difference: [+/-X%]
+- Variant A: [rate] ([replies] of [sends])
+- Variant B: [rate] ([replies] of [sends])
+- Difference: [+/-X%], [holds / does not hold] (difference in replies against 2 × the square root of their sum)
 - Winner: [A/B/Inconclusive]
-- Sample size: [sends per variant]
+- Sample: [planned replies and sends per variant; both reached it: yes/no]
 - Learning: [What we now know]
-- Next action: [Apply winner / Run follow-up / Need more data]
+- Next action: [Apply winner / Keep the control and test a bolder change]
 ```

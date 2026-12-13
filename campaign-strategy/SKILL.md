@@ -132,7 +132,7 @@ The campaign plan (`plan.md`) owns ICP, messaging-angle, offer, and whole-sequen
 - At most **1 test per strategy**, and it must support the plan's Testing Hypothesis (refine HOW, never change WHAT).
 - Hold constant the ICP, angle, offer, and AI variables; vary one delivery element only.
 - State a hypothesis and one primary metric: reply rate, positive (interested) reply rate, or click rate. Never opens.
-- Propose only with 5,000+ prospects and two reasonable approaches. Skip for a first campaign, under 2,000 contacts, an already complex macro test, no clear hypothesis, or when the plan tests ICP.
+- Propose only when the segment reaches the test's sample and there are two reasonable approaches. Size the sample by replies, not sends: from the client's own reply rate on earlier campaigns, the replies and sends each variant needs for the smallest lift worth acting on (Sample Size in `references/sequence-tests-guide.md`). Skip for a first campaign (no baseline yet), a segment under twice the sends per variant, an already complex macro test, no clear hypothesis, or when the plan tests ICP.
 - Variants are A/B arms: each one sends to its share of the segment. Once the sequence is sending, a copy change replaces the steps, never a new Variant B; add a variant then only when the user asks for a new test.
 
 Testable variables, the section format, examples, and anti-patterns: `references/sequence-tests-guide.md`.
