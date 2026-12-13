@@ -151,6 +151,7 @@ No code checks this copy for you: count words, links and spam words, and check f
 
 Before deciding, prepare the corrected copy (mechanical fixes where possible: variable syntax, signature, trimming to the band, safe spam alternatives, removing a second link) and re-check it against every HARD/REJECT rule and the lint.
 
+
 **Pass (score >= 4.5 and no HARD/REJECT left after fixes):**
 1. Apply every fix to the copy and re-check the result against the lint and every HARD/REJECT rule.
 2. Write the corrected sequence to `{segment folder}/emails_v2.md` in the same shape as `emails.md` (headings, wait days, variants, `## Notes` with the Voice Card), replacing the file when it exists. Leave `emails.md` as it is: it is the draft of record.
