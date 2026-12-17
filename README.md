@@ -58,27 +58,27 @@ npx skills add Ken-Technology/cold-email-skills
 **3. Install a single skill:**
 
 ```bash
-npx skills add Ken-Technology/cold-email-skills/email-copywriting
+npx skills add Ken-Technology/cold-email-skills --skill email-copywriting
 ```
 
-Each skill is a plain markdown file. Worst case, open the `SKILL.md` and paste it into any LLM.
+Each skill is a plain markdown file at `skills/<name>/SKILL.md`. Worst case, open it and paste it into any LLM.
 
 ## The skills
 
 | Skill | What you get |
 | --- | --- |
-| [cold-email-campaign](cold-email-campaign/SKILL.md) | The orchestrator. Runs the whole playbook end to end and stops at ready-to-send files. |
-| [create-campaign](create-campaign/SKILL.md) | The same orchestrator under the name Kenso uses for it. Install either one. |
-| [knowledge-setup](knowledge-setup/SKILL.md) | A company knowledge folder: overview, ideal customer, pricing, proof, competitors and voice, each fact with its source. |
-| [client-research](client-research/SKILL.md) | A research doc synthesized from your notes, meeting transcripts, and website. |
-| [search-strategy](search-strategy/SKILL.md) | Your ICP turned into portable search filters for Apollo, Sales Nav, Clay, or any list tool. |
-| [qualification](qualification/SKILL.md) | AI prompts that evaluate whether a prospect actually fits your audience. |
-| [segmentation](segmentation/SKILL.md) | AI prompts that divide a prospect list into campaign segments. |
-| [campaign-strategy](campaign-strategy/SKILL.md) | A per-segment sequence blueprint with AI personalization variables. |
-| [email-copywriting](email-copywriting/SKILL.md) | The actual emails: hooks, body, CTAs, signatures, personalization placeholders. |
-| [email-review](email-review/SKILL.md) | A hard-rule review pass that scores copy 1-5 and iterates until it clears 4.5. |
-| [prompt-writer](prompt-writer/SKILL.md) | Personalization prompts you can run in any personalization tool or LLM. |
-| [lead-magnet](lead-magnet/SKILL.md) | Lead magnet ideas and designs for click-based and reply-based campaigns. |
+| [cold-email-campaign](skills/cold-email-campaign/SKILL.md) | The orchestrator. Runs the whole playbook end to end and stops at ready-to-send files. |
+| [create-campaign](skills/create-campaign/SKILL.md) | The same orchestrator under the name Kenso uses for it. Install either one. |
+| [knowledge-setup](skills/knowledge-setup/SKILL.md) | A company knowledge folder: overview, ideal customer, pricing, proof, competitors and voice, each fact with its source. |
+| [client-research](skills/client-research/SKILL.md) | A research doc synthesized from your notes, meeting transcripts, and website. |
+| [search-strategy](skills/search-strategy/SKILL.md) | Your ICP turned into portable search filters for Apollo, Sales Nav, Clay, or any list tool. |
+| [qualification](skills/qualification/SKILL.md) | AI prompts that evaluate whether a prospect actually fits your audience. |
+| [segmentation](skills/segmentation/SKILL.md) | AI prompts that divide a prospect list into campaign segments. |
+| [campaign-strategy](skills/campaign-strategy/SKILL.md) | A per-segment sequence blueprint with AI personalization variables. |
+| [email-copywriting](skills/email-copywriting/SKILL.md) | The actual emails: hooks, body, CTAs, signatures, personalization placeholders. |
+| [email-review](skills/email-review/SKILL.md) | A hard-rule review pass that scores copy 1-5 and iterates until it clears 4.5. |
+| [prompt-writer](skills/prompt-writer/SKILL.md) | Personalization prompts you can run in any personalization tool or LLM. |
+| [lead-magnet](skills/lead-magnet/SKILL.md) | Lead magnet ideas and designs for click-based and reply-based campaigns. |
 
 Run the orchestrator for the full pipeline, or any skill on its own - they all read and write plain files.
 
@@ -122,7 +122,7 @@ Fork it. The copy rules in `email-review`, the sequence blueprints in `campaign-
 
 Issues and PRs welcome. The skill files are generated from Kenso's source, so a PR here is carried into that source and comes back with the next sync rather than merged as is. If a skill produced weak output, open an issue with the prompt you used and the artifact it wrote - that is the most useful bug report for a skills repo.
 
-Maintainers: Kenso's ken-backend repo publishes this one. Every skill folder, this README and LICENSE are generated from `mcp/src/ken_mcp/skills` there, and its `cold-email-skills-sync.yml` workflow opens and merges a sync PR here whenever they change on its `main`. Run it by hand with `gh workflow run cold-email-skills-sync.yml -R Ken-Technology/ken-backend --ref main`. To publish without it, run `cd mcp && uv run python scripts/build_skill_packages.py write --files-out <a checkout of this repo>` in ken-backend and open a PR with the change. Do not edit the skill files here by hand.
+Maintainers: Kenso's ken-backend repo publishes this one. The `skills/` folder, this README and LICENSE are generated from `mcp/src/ken_mcp/skills` there, and its `cold-email-skills-sync.yml` workflow opens and merges a sync PR here whenever they change on its `main`. Run it by hand with `gh workflow run cold-email-skills-sync.yml -R Ken-Technology/ken-backend --ref main`. To publish without it, run `cd mcp && uv run python scripts/build_skill_packages.py write --files-out <a checkout of this repo>` in ken-backend and open a PR with the change. Do not edit the skill files here by hand.
 
 ## License
 
