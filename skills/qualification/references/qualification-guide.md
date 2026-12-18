@@ -56,7 +56,7 @@ NOT available:
 A menu to pick from, not a checklist to include in full. Always include competitor exclusion; add one or two others only if they're a real risk for this audience. Keep each line short.
 
 - **Competitor** (always): "Company provides [client's service/product category]"
-- **Business model**: B2C when targeting B2B; agency/consultancy when targeting product companies
+- **Business model**: B2C when targeting B2B; agency/consultancy when targeting product companies. A campaign built from several lists qualifies their union: when one list is agencies on purpose (SaaS founders and agency founders), never disqualify agencies, and disqualify only a lead that fits none of the lists
 - **Company stage**: pre-revenue/stealth, or acquired/merged
 - **Role mismatch**: contractors/freelancers or board/advisors when targeting operators
 

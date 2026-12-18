@@ -1,6 +1,6 @@
 # Copy craft
 
-Condensed writing rules for cold email, subject lines, lead magnets, and any client-facing copy. They sit on top of the voice rules in `references/sound-human.md` and the word bands and lint contract in **email-copywriting**. Where they conflict with a hard email constraint (Email 1 at most 80 static words, follow-ups 30-60, subject under 6 words, one CTA, one link), the hard constraint wins. Compress the craft into it.
+Condensed writing rules for cold email, subject lines, lead magnets, and any client-facing copy. They sit on top of the voice rules in `references/sound-human.md` and the word bands and lint contract in **email-copywriting**. Where they conflict with a hard email constraint (Email 1 50-80 static words, follow-ups 30-60, subject under 6 words, one CTA, one link), the hard constraint wins. Compress the craft into it.
 
 ## Core principle
 

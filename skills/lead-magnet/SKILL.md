@@ -169,6 +169,7 @@ Generate 3-5 lead magnet concepts. For each:
 - Score against the Five Qualities framework
 - Match to the client's resources and capabilities
 - Consider implementation effort vs. expected impact
+- Plan the build in the client's brand and voice: every page, PDF or tool a prospect sees carries the client's logo, colors and fonts, and reads like the client's own website
 
 ### Step 5: Get User Input
 

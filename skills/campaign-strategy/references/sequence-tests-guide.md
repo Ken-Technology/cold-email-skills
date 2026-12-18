@@ -25,7 +25,7 @@ Define micro-level tests within a single campaign to optimize email delivery. Th
 | Test | Variant A | Variant B | When to Use |
 |------|-----------|-----------|-------------|
 | Personalization | AI-generated `{{Subject Line}}` | Static curiosity hook | When you want to test if a personalized subject earns more replies |
-| Length | Short (3-4 words): "Quick q" | Medium (6-8 words): "Quick question about {company}" | When testing clarity vs intrigue |
+| Length | Short (2-3 words): "outbound at {company}" | Longer (5-6 words, the top of the limit): "more demos for {company} this quarter" | When testing clarity vs intrigue |
 | Format | Question: "Struggling with X?" | Statement: "Most CTOs miss this" | When testing engagement style |
 | Specificity | Company reference: "{company} growth" | Role reference: "For CTOs scaling teams" | When testing relevance approach |
 
@@ -56,7 +56,7 @@ Define micro-level tests within a single campaign to optimize email delivery. Th
 
 | Test | Variant A | Variant B | When to Use |
 |------|-----------|-----------|-------------|
-| Length | Short (3-4 lines, ~50 words) | Medium (5-7 lines, ~100 words) | When testing engagement vs detail |
+| Length | Short (3-4 lines, the bottom of the band: about 50 static words in Email 1, about 35 in a follow-up) | Long (5-7 lines, the top of the band: about 75 in Email 1, 55 in a follow-up) | When testing engagement vs detail |
 | Format | Paragraph (flowing prose) | Bullets (scannable list) | When testing readability |
 | Single vs Multiple Points | One focused benefit | 2-3 quick benefits | When testing clarity vs breadth |
 
@@ -71,8 +71,9 @@ Define micro-level tests within a single campaign to optimize email delivery. Th
 - **Affected Emails**: All emails
 
 **Implementation for email-copywriting:**
-- All emails Variant A: Write standard length (~100 words)
-- All emails Variant B: Cut to essentials (~50 words)
+- All emails Variant A: the top of each band (Email 1 about 75 static words, follow-ups about 55)
+- All emails Variant B: cut to essentials at the bottom of each band (Email 1 about 50, follow-ups about 35: a shorter close with no PS falls under the 40-word body floor)
+- Both stay inside the lint's bands (Email 1 50-80 static words, follow-ups 30-60): a variant over its band fails review
 ```
 
 ### PS Line Tests
@@ -81,7 +82,7 @@ Define micro-level tests within a single campaign to optimize email delivery. Th
 |------|-----------|-----------|-------------|
 | Inclusion | Include AI-generated `{{PS Line}}` | No PS line | When testing if personalization adds or detracts |
 | Content Type | Personal (location/school reference) | Professional (role observation) | When testing connection type |
-| Placement | Email 1 only | Multiple emails | When testing sequence engagement |
+| Placement | Email 1 only | Email 1 and the last email (never the middle emails) | When testing sequence engagement |
 
 **Example: PS Line Inclusion Test**
 ```markdown
@@ -91,11 +92,11 @@ Define micro-level tests within a single campaign to optimize email delivery. Th
 - **Variant B (Test)**: No PS line - end email at CTA
 - **Hypothesis**: The guarantee message is already strong; PS may dilute focus
 - **Primary Metric**: Reply rate
-- **Affected Emails**: Email 1 and Email 4 (the emails that currently use {{PS Line}})
+- **Affected Emails**: Email 1 and Email 4 (the emails that carry a PS variable: `{{PS Line}}` and `{{Final PS Line}}`)
 
 **Implementation for email-copywriting:**
 - Email 1: Write two versions - one with {{PS Line}}, one without
-- Email 4: Write two versions - one with {{PS Line Final}}, one without
+- Email 4: Write two versions - one with {{Final PS Line}}, one without
 - Emails 2-3: No variants needed
 ```
 
@@ -103,9 +104,11 @@ Define micro-level tests within a single campaign to optimize email delivery. Th
 
 | Test | Variant A | Variant B | When to Use |
 |------|-----------|-----------|-------------|
-| Commitment Level | Low: "Curious if relevant?" | Direct: "Worth 15 minutes?" | When testing response friction |
-| Format | Question: "Interested in learning more?" | Statement: "Let me know if this helps." | When testing engagement style |
-| Specificity | Open: "Thoughts?" | Specific: "Can we chat Tuesday?" | When testing urgency |
+| Commitment Level | Lighter ask for the offer: "Want me to send the sample?" | Heavier ask: "Want me to walk you through it this week?" | When testing response friction |
+| Format | Yes/no: "Want me to walk you through it?" | Either/or: "Want the walkthrough by email, or on a call?" | When testing engagement style |
+| Specificity | Open: "Want a walkthrough?" | Specific: "Can I walk you through it Tuesday?" | When testing urgency |
+
+Every variant asks for the offer, Email 1 included. A diagnostic question ("Curious if relevant?", "Thoughts?", "Worth a look?") is not a CTA, so it is never a variant.
 
 ### Tone Tests
 
@@ -245,7 +248,7 @@ Why: Testing whether leading with the case study (Email 1) or building to it (Em
 **Plan macro test**: Lead Magnet (PDF vs Demo)
 **Compatible sequence test**: CTA Phrasing
 
-Why: Testing whether low-commitment ("Curious?") or direct ("Worth 15 min?") CTAs drive more downloads/bookings.
+Why: Testing whether a lighter ask for the offer ("Want me to send the PDF?") or a heavier one ("Want me to walk you through it on a call?") drives more downloads/bookings. Both ask for the offer: a diagnostic question ("Curious?", "Worth a look?") is not a CTA and is never a variant, and neither line names a time commitment ("15 min").
 
 ## Anti-Patterns (What NOT to Do)
 

@@ -6,7 +6,7 @@ The copy is reproduced as sent, with four updates so it matches today's rules: s
 
 The exemplars sign with the two-line sender-name block. In your own copy a single `{sender_signature}` line takes its place (the Signature rule in **email-copywriting**); the block is the alternative when the sending tool has no signature variable.
 
-**Learn the habits, not the letter.** These emails predate the spam-word budget, the PS rules and the link rules. Do not copy their "free trials" or "guarantee included" wording (spam tiers), the PS on every email (the default is Email 1 and the last email, formatted `PS: `), or the shortest close without a PS (about 33 static words: count the whole body, greeting through signature, against the lint's 40-word floor). The word bands today: Email 1 50-80 static words, follow-ups 30-60, one value-stack email up to ~100.
+**Learn the habits, not the letter.** These emails predate the spam-word budget, the PS rules and the link rules. Do not copy their "free trials" or "guarantee included" wording (spam tiers), the PS on every email (the default is Email 1 and the last email, formatted `PS: `), or the shortest close, which has no PS and about 33 static words (count the whole body, greeting through signature, against the lint's 40-word floor) and asks only for a reply to stop: every email asks for the offer. The word bands today: Email 1 50-80 static words, follow-ups 30-60, one value-stack email up to ~100.
 
 ## Exemplar 1: "Free Trial" offer sequence (campaign 431)
 
