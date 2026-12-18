@@ -170,7 +170,7 @@ variables = [
   {"name": "Industry Insight", "order": 3, "prompt": "Based on their industry (from the LinkedIn company page), write 1 sentence connecting a common challenge in their space to the value proposition. Make it specific to their industry, not generic. Should feel like an observation from someone who understands their market."},
   {"name": "PS Line", "order": 4, "prompt": "Write a PS line starting with 'PS: '. 1-2 sentences max. Reference a small, specific detail from their LinkedIn or website that most people wouldn't notice. Be casual and human. Can include subtle humor if appropriate. Goal: make them feel noticed without being creepy or generic."},
   {"name": "Bump First Line", "order": 5, "prompt": "Write a brief opener for a follow-up email that adds a new angle to the previous email's topic, tied to the challenges of their role based on their LinkedIn title. Under 15 words. Conversational, like a colleague continuing a conversation. Don't mention the previous email."},
-  {"name": "Final First Line", "order": 6, "prompt": "Write a brief, respectful opener for the closing email that gives one more reason this matters to them, tied to something specific from their company website or LinkedIn page. Under 15 words. Never mention that this is the last email, and never sound desperate or guilt-tripping."}
+  {"name": "Final First Line", "order": 6, "prompt": "Write a brief, respectful opener for the closing email that gives one more reason this matters to them, tied to something specific from their company website or company LinkedIn page. Under 15 words. Never mention that this is the last email, and never sound desperate or guilt-tripping."}
 ]
 ```
 

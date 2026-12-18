@@ -102,10 +102,12 @@ A static opener that fails (a)-(d) is a REJECT. A failing sample is fixed in its
 - [ ] Default layout respected: openers and PS lines not on every email.
 - [ ] **Signature:** every email ends with `{sender_signature}` on its own line, or, when the user's sending tool has no signature variable, a signoff then `{sender_first_name} {sender_last_name} - <title> at <Client Company>`. REJECT a hard-coded sender name or a missing signature. In the two-line block the company name is a link to the client site, except in an email whose one link is the CTA link, where it stays plain.
 - [ ] A PS variable sits on its own line after the signature.
+- [ ] **Follow-up references:** REJECT a follow-up that refers to "the campaign" or to any earlier email the prospect cannot place; it names the thing that was sent.
 
 #### Formatting
 - [ ] Paragraphs of 1-3 sentences with spacing; no ALL CAPS; no bold or other styling; no calendar link in Email 1.
-- [ ] **Email 1 to Google recipients:** the one link alone on its own line, short, on the sender's own domain; the proof in the text, not only behind the link; no bold, HTML signature, logo, image, video, handwritten letter or designed email. FLAG each miss, unless the user said every lead is on Microsoft.
+- [ ] **Email 1 to Google recipients:** the one link alone on its own line, short, on the sender's own domain; the proof in the text, not only behind the link; no bold, HTML signature, logo, image, video, handwritten letter or designed email. REJECT each miss, unless the user said every lead is on Microsoft.
+- [ ] **Email 1 LinkedIn line, every provider:** a LinkedIn line in the sign-off counts as a link, so REJECT an Email 1 that carries another link and a LinkedIn line. Follow-ups keep theirs.
 
 #### Brevity and punch (HARD - the #1 operator complaint)
 - [ ] **Count the static body words** of every email (prose + CTA; not the greeting, AI-variable lines, or signature; a static PS is excluded but capped at ~35 words in at most 1-2 emails). Bands: **Email 1 50-80 words, follow-ups 30-60.** REJECT an Email 1 over 80 or a follow-up over 60, except one value-stack email per sequence (~100 words, numbered lines with real numbers). FLAG an email under its band. The lint's 40-word floor on the whole body still applies. Report each count.

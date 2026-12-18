@@ -100,10 +100,10 @@ Share the [Company X] case study. Focus on their situation before (similar to pr
 Include the concrete metric (e.g., "reduced [X] by 40%"). Mention 1-2 other recognizable customer names in their industry if available from research.
 
 **CTA:**
-Reply-based ask for the offer: "Worth a quick chat to see if this applies?"
+Reply-based ask for the offer: "Want me to walk you through how [Company X] did it?"
 
 **Tone:**
-Slightly more confident than Email 1. Still conversational. 6-8 lines.
+Slightly more confident than Email 1. Still conversational. 3-5 lines, inside the 30-60 word follow-up band.
 
 **Sequence Context:**
 Builds on Email 1's problem awareness with proof it's solvable. Sets up Email 3's lead magnet or direct ask.
@@ -148,7 +148,7 @@ Reframe with second-strongest value angle. Be direct about why you reached out a
 One brief proof point if natural. Don't overload.
 
 **CTA:**
-Simple yes/no ask for the offer: "Worth a 15-minute walkthrough?" Respectful but clear.
+Simple yes/no ask for the offer: "Want me to walk you through it?" Respectful but clear. No time commitment ("15 min") in the CTA line.
 
 **Tone:**
 Direct, respectful. 4-5 lines max. No guilt, no desperation.

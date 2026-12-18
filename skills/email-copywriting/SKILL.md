@@ -131,6 +131,7 @@ The default AI draft is a 6-7/10. The gap is closed by compression, not polish: 
 ### Transitions (CRITICAL)
 - When an email opens with `{{First Line}}`, the first static sentence **must continue that thought**. Jumping from a personalized line to a generic statement ("Scaling a SaaS company...") reads like two emails stitched together - a top failure mode.
 - Design the `{{First Line}}` prompt to end on a bridge the static body completes.
+- **A follow-up names what was sent.** A follow-up that refers to an earlier email names the thing ("the outbound doc I put together for Acme", "the 3 emails I drafted for your RevOps list"), never "the campaign" or "my last email": prospects answer "what campaign?".
 
 ### Greetings (every email)
 - Every email, follow-ups included, opens with a greeting and an empty line. Email 1: `Hey {firstName},`. Follow-ups: `Hey {firstName},` or the bare `{firstName},`.
@@ -210,6 +211,8 @@ A recipient on Google (Google Workspace or gmail.com) should get Email 1 as plai
 - No bold, HTML signature, logo, image, video, handwritten letter or designed email in Email 1: each turns it into HTML.
 
 A recipient on Microsoft (Microsoft 365 or outlook.com) can get the email as written.
+
+Every Email 1, whatever the provider: a LinkedIn line in the sign-off counts as a link, so an Email 1 with another link carries no LinkedIn line. Follow-ups keep theirs.
 
 ### Pain point testing
 - The first pain you reach for is rarely the winner. Propose several candidates and test them as Email 1 variants; note which pain each variant leads with.
@@ -299,7 +302,7 @@ When asked to improve an existing sequence (`mode: "edit"`, analytics or feedbac
 A recruiting campaign writes to candidates about one role; take the role (title, company, place, remote policy, pay range) from the user or the plan. The lint contract, the variables and the principles above all hold, with these changes:
 
 - You write as a recruiter to one person about one job. Open with why people like them fit (the segment's angle) and say the role in plain words: title, company, place and remote policy, and the pay range when the role gives one. Never invent pay, perks or a team size.
-- The ask is small: a reply, or a 15 minute call. Never a demo, a trial or pricing.
+- The ask is small: a reply, or a short call. Never a demo, a trial or pricing. The call's length goes in the body, never in the CTA line, as for any campaign.
 - Never mention or guess age, gender, race, religion, disability, family status or nationality, and never say they look open to work or unhappy where they are. Name an event about the candidate (a promotion, a new job) only when the segment sources it, like any event claim.
 - LinkedIn goes first, email second, unless the plan names one channel. The candidate gets a connection request with a note, then a message (InMail when they did not connect), and email only when LinkedIn did not reach them. Every email must read well to someone who never saw the LinkedIn messages: never write "as I said on LinkedIn". An email-only plan writes the emails and no LinkedIn texts; a LinkedIn-only plan writes the LinkedIn texts and no emails.
 - LinkedIn texts: the note has no link and stays well under 200 characters with the names filled in, about 150 as written: LinkedIn takes 200 characters from an account without Premium and 300 with it, and a filled name can make the note longer. The message is at most 1,900 characters; the InMail subject is 1 to 200 characters. Most LinkedIn tools fill only the first name, last name and company, so keep to `{firstName}`, `{lastName}` and `{company}`, each with an optional fallback such as `{firstName|there}`. Never put an AI variable in LinkedIn text.

@@ -14,7 +14,7 @@ Create prompts that generate custom content for each prospect using their websit
 ]
 ```
 
-`prompt_name` is the variable name: Title Case with spaces, 30 characters or fewer, used verbatim as the double-brace token in the copy (e.g. `{{First Line}}`) and as the prompt-writer variable name. When a slot recurs, name each instance uniquely (`PS Line`, `PS Line 2`) so each gets its own prompt.
+`prompt_name` is the variable name: Title Case with spaces, 30 characters or fewer, used verbatim as the double-brace token in the copy (e.g. `{{First Line}}`) and as the prompt-writer variable name. When a slot recurs, name each instance uniquely (`PS Line`, `Final PS Line`) so each gets its own prompt.
 
 ## Data Sources (ONLY these available)
 
@@ -184,14 +184,9 @@ Every description must specify:
     "prompt_description": "From company website, identify what they sell and to whom. Write 1 sentence showing you understand their business model. Example: 'Selling [product type] to [customer type] usually means [relevant operational challenge].' Use their actual product/market language."
   },
   {
-    "prompt_name": "Role Challenge",
-    "prompt_location": "email_2_hook",
-    "prompt_description": "Based on their LinkedIn title, reference a challenge typical for that role. Be specific to seniority level. Directors: cross-team coordination, resource allocation. VPs: strategic initiatives, executive reporting. Keep to 1 sentence."
-  },
-  {
     "prompt_name": "PS Line",
     "prompt_location": "email_1_last_line",
-    "prompt_description": "Write PS referencing a detail from LinkedIn: their location, school, previous company, or years in role. Keep genuine and brief. Example: 'PS - Fellow [city] person here' or 'PS - Saw you came from [previous company] - interesting transition.' Start with 'PS'. 1 sentence max."
+    "prompt_description": "Write PS referencing a detail from LinkedIn: their location, school, previous company, or years in role. Keep genuine and brief. Example: 'PS: Fellow [city] person here' or 'PS: Saw you came from [previous company], interesting move.' Start with 'PS: '. 1 sentence max."
   }
 ]
 ```

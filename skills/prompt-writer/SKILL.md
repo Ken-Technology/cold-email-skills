@@ -262,6 +262,7 @@ Show the draft in the `prompts.md` shape from Task 4, before you write the file.
 
 - [ ] Every strategy variable and every live-sequence `{{Title Case}}` token has a prompt; Subject Line included when used
 - [ ] Names Title Case, max 30 chars, unique after snake_case normalization, matching the tokens
+- [ ] Each variable's location and email(s) match where its token sits in the sequence
 - [ ] No body token reused across emails (one value per lead)
 - [ ] Prompt text max 4096 chars, no `---` line, no lead-variable syntax
 - [ ] Valid data sources only (enrichments or safe defaults)

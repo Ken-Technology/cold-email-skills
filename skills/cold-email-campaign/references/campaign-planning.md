@@ -85,7 +85,7 @@ Campaigns also serve market research (which segments engage), message testing (w
 ### 8. Copy & CTA Conventions (carry into every segment)
 State these in the plan so they flow to campaign-strategy, email-copywriting, and email-review:
 - **The offer drives every email.** Every email closes by asking for the actual offer (demo, walkthrough, call, sample), **including Email 1**. Never open with a soft diagnostic question as a fake CTA.
-- **Short and punchy.** Static bodies stay at or under ~80 words; follow-ups well under.
+- **Short and punchy.** Email 1 is 50-80 static words, follow-ups 30-60 (one value-stack email may reach about 100), and the whole body 40-180 words: the email-review lint's numbers.
 - **No salesy follow-up endings.** The final email never announces itself ("Last note from me", "just following up").
 - **Variable + signature format.** AI variables use double braces around a Title Case name. Every email signs off `{sender_first_name} {sender_last_name} - [title] at [linked client company]`. `{sender_signature}` is deprecated.
 

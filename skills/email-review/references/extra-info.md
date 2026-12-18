@@ -107,7 +107,7 @@ Don't follow templates blindly. Most cold email templates online range from horr
     *   Right: "Can I show you how the audience layering works?" or, in the body, "I can walk you through it in about 30 minutes. Worth a call?"
 *   Keyword-trigger CTAs read as spam:
     *   Wrong: `Reply "ICP" and I'll map out how we'd approach yours.`
-    *   Right: `Curious how we'd approach your ICP? Just reply and I'll map it out.`
+    *   Right: `Want me to map out how we'd approach your ICP?`
 
 **Tone Mistakes:**
 *   Being too formal/corporate

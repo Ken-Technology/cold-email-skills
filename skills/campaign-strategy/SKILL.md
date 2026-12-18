@@ -11,6 +11,8 @@ Transform the client research and the campaign plan into an actionable email str
 
 Runs after the campaign plan (**create-campaign**) and **segmentation**, once per segment (`0 - default` included). Then: **email-copywriting** drafts the segment's `emails.md`, **email-review** scores it and writes the reviewed `emails_v2.md`, and **prompt-writer** writes and tests the AI variable prompts in `prompts.md`. Never skip to copy without a strategy for that segment.
 
+The Default segment still sends, to every qualified lead that fits no other segment: give it the broadest framing of the offer and the most universal proof, never an empty strategy.
+
 ## Workspace
 
 Everything lives in the campaign folder `./cold-email/{slug}/`:
@@ -89,8 +91,9 @@ Tone: [description]
 - **2-6 emails, usually 3-5.** Follow the step count in the plan.
 - **Wait days**: the wait on Email N is the days **before Email N sends**, counted from the previous email. Email 1 is `0`; follow-ups wait 2-4 days; the final email may wait up to 5. Send days 0/3/7/11 are wait days **0/3/4/4** (not cumulative). Putting the gap after Email N onto Email N is the common off-by-one. State the cadence once (`Cadence: waitDays 0/3/4/4`) and on each email (`**Delay:** N days`).
 - **CTAs**: reply-based for meetings, click-based for lead magnets. **Every email asks for the actual offer, including Email 1**, which leads with the strongest version of that ask. No soft diagnostic questions as CTAs. Never send a naked booking link; ask a direct question first.
-- **Length**: static bodies at or under ~80 words, follow-ups well under. email-review enforces a hard ceiling.
+- **Length**: Email 1 is 50-80 static words (prose and CTA, without the greeting, AI-variable lines, signature or PS), follow-ups 30-60, and one value-stack email per sequence may reach about 100. The whole body, greeting through signature and PS, is 40-180 words. These are the lint's numbers, and email-review enforces them.
 - **Format**: AI variables are double-brace Title Case tokens (e.g. `{{First Line}}`). Every email signs off with `{sender_signature}` on its own line, or the two-line sender-name block when the user's sending tool has no signature variable (**email-copywriting** has the rule).
+- **Follow-ups**: a follow-up that refers to an earlier email names what was sent ("the audit I put together for Acme"), never "the campaign".
 - **Lead magnets**: you may recommend an asset for the client to create, but never reference or link one in the sequence unless the research proves it exists.
 
 ### Per-Email Blueprint
@@ -109,10 +112,10 @@ Format and a full worked example: `references/email-sequence-guide.md`.
 
 Each variable is a name plus a description.
 
-- **Name** - Title Case with spaces, 30 characters or fewer (`Subject Line`, `First Line`, `PS Line`). It must match exactly across this strategy, the `{{...}}` tokens in the copy, and the prompt-writer variable names. Name a recurring slot uniquely (`PS Line`, `PS Line 2`).
+- **Name** - Title Case with spaces, 30 characters or fewer (`Subject Line`, `First Line`, `PS Line`). It must match exactly across this strategy, the `{{...}}` tokens in the copy, and the prompt-writer variable names. Name a recurring slot uniquely (`PS Line`, `Final PS Line`).
 - **Description** - states all five: what to generate, the exact data source, tone, a length limit, and a fallback ("If [data] is not available, skip").
-- **Default layout** - `First Line` + `PS Line` in Email 1 and `PS Line 2` in the last email only, not a first line and PS on every email.
-- **Proven templates** - Subject Line: 3-4 words (max 6), lowercase except the first letter and proper nouns, no ending punctuation or emojis, one specific detail. First Line: under 20 words, no greeting, no question, an observation about their role, company, or market. PS Line: 1-2 casual sentences starting with "PS", one small profile detail, never an invented connection.
+- **Default layout** - `First Line` + `PS Line` in Email 1, no AI-variable lines in the middle emails, and optionally `Final PS Line` in the last email. Never a first line and PS on every email. Add a line to a middle email only when the strategy names a reason, with its own name (`Bump First Line`).
+- **Proven templates** - Subject Line: 3-4 words (max 6), lowercase except the first letter and proper nouns, no ending punctuation or emojis, one specific detail. First Line: under 20 words, no greeting, no question, an observation about their role, company, or market. PS Line: 1-2 casual sentences starting with "PS: ", one small profile detail, never an invented connection.
 
 Data fields, more variable types, and depth levels: `references/ai-variables-guide.md`.
 
