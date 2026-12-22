@@ -1,47 +1,20 @@
 # The Building Block Approach
 
-## Philosophy
+Treat copy and campaigns as building blocks. There is no one perfect email for everyone: test many combinations of blocks, send the right ones to specific groups in the audience, then double down on what works.
 
-Treat copy as building blocks. Combine these building blocks so that, in the end, something nice flows. When you treat copy like building blocks - like Legos - you can test as many combinations as possible, and it becomes relatively easy to iterate.
+## The blocks
 
-The approach is to test as many combinations as possible to see which one works. It's about sheer volume of combinations. For us, volume is how we discover what works and then double down on it.
+- **ICP**: company size, industry, role or title.
+- **Messaging angle**: pain point, opportunity, social proof, ROI or results.
+- **Offer**: demo or meeting request, free resource or lead magnet (only one that exists), case study share (only a real one), quick question or reply.
+- **Sequence structure**: 3-email quick touch, 5-email nurture, 4-email with lead magnet.
 
-**Key Principle:**
+## Testing them
 
-> It's not about creating one perfect piece of copy and sending it to everyone. It's about creating many different combinations of copy and sending the right combinations to specific avatars within our audience.
+1. **Start with a hypothesis** - which combinations should work, and why.
+2. **Create variations** - build different combinations of blocks.
+3. **Test in parallel** - run multiple campaigns at the same time.
+4. **Measure** - compare reply rate, positive (interested) reply rate and clicks. Count replies as distinct contacts, leave out out-of-office, and never judge by opens.
+5. **Double down** - scale what works, cut what doesn't.
 
-## How This Applies to Campaign Strategy
-
-When creating campaigns, think in terms of testable building blocks:
-
-**ICP Blocks:**
-- Different company sizes
-- Different industries
-- Different roles/titles
-
-**Messaging Angle Blocks:**
-- Pain point focused
-- Opportunity focused
-- Social proof focused
-- ROI/results focused
-
-**Offer Blocks:**
-- Demo/meeting request
-- Free resource/lead magnet (only one that exists)
-- Case study share (only a real one)
-- Quick question/reply
-
-**Sequence Structure Blocks:**
-- 3-email quick touch
-- 5-email nurture
-- 4-email with lead magnet
-
-## Building Block Testing Strategy
-
-1. **Start with hypotheses** - What combinations do you think will work?
-2. **Create variations** - Build different combinations of blocks
-3. **Test in parallel** - Run multiple campaigns simultaneously
-4. **Measure and learn** - Which combinations perform best, by reply rate, positive (interested) reply rate and clicks? Count replies as distinct contacts, leave out out-of-office, and never judge by opens
-5. **Double down** - Scale what works, cut what doesn't
-
-Before you cut a block, rule out the other causes: read the reply classification (interested replies filed wrong make good copy look dead), check bounces (a campaign at about 3% or 100 bounces never got a fair test), and below about 100 sends compare absolute counts, not rates.
+Before you cut a block, rule out the other causes: read the reply classification (interested replies filed wrong make good copy look dead), check bounces (a campaign with hard bounces above 5% of sends never got a fair test), and below about 100 sends compare absolute counts, not rates.

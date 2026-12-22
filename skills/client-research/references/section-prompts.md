@@ -1,21 +1,12 @@
 # Section Prompts Reference
 
-Detailed guidance for each section of the client research document.
-
-## Table of Contents
-1. [Elevator Pitch](#elevator-pitch)
-2. [Executive Summary](#executive-summary)
-3. [Product Overview](#product-overview)
-4. [Target Market](#target-market)
-5. [Case Studies](#case-studies)
-6. [Lead Magnets](#lead-magnets)
-7. [Additional Context](#additional-context)
+Guidance for each section of the client research document. Everything comes from the sources: extract, never invent or suggest.
 
 ---
 
 ## Elevator Pitch
 
-A few-second hook you could say out loud to the primary ICP if they bumped into them in an elevator. Goes at the very top of `research.md`.
+A few-second hook you could say out loud to the primary ICP in an elevator. Goes at the very top of `research.md`.
 
 **Format:**
 ```
@@ -25,10 +16,10 @@ A few-second hook you could say out loud to the primary ICP if they bumped into 
 ```
 
 **Rules:**
-- Name the ICP specifically in the question (e.g., "VP of Sales at a 200-person B2B SaaS"). Pull from the Target Market section - don't invent.
-- Answer in 1-3 sentences, spoken-English, no buzzwords. If you wouldn't say it out loud, rewrite.
+- Name the ICP specifically in the question (e.g., "VP of Sales at a 200-person B2B SaaS"), from the Target Market section.
+- Answer in 1-3 sentences of spoken English, no buzzwords. If you wouldn't say it out loud, rewrite.
 - Lead with the sharpest pain or outcome for that ICP, then the mechanism. End with curiosity, not a CTA.
-- Extract from sources only. If the sources don't support a clear pitch, write a conservative version grounded in the product's actual mechanism.
+- If the sources don't support a clear pitch, write a conservative version grounded in the product's actual mechanism.
 
 **Bad**: "We're an AI-powered platform that helps companies scale outbound."
 **Good**: "Most heads of sales I talk to are burning a full SDR salary just to keep a list clean - we replace that with a pipeline that finds and verifies leads overnight, so your reps wake up to a queue instead of a spreadsheet."
@@ -37,38 +28,24 @@ A few-second hook you could say out loud to the primary ICP if they bumped into 
 
 ## Executive Summary
 
-Write a comprehensive executive summary in 3 paragraphs for high-level industry and category understanding.
+The Summary under About the Company, in 3 concise paragraphs:
 
-**Paragraph 1 - Business Overview**: What they do, who they serve, their market position, and core value proposition.
-
-**Paragraph 2 - Differentiation & Approach**: Key differentiators, unique approach, how they win leads and deals, competitive advantages.
-
-**Paragraph 3 - Strategic Context**: Target market insights, proven results, strategic priorities, key opportunities for outbound success.
-
-Every sentence should provide strategic value. Be concise but rich in detail.
+1. **Business Overview**: what they do, who they serve, their market position, and core value proposition.
+2. **Differentiation & Approach**: key differentiators, unique approach, how they win leads and deals, competitive advantages.
+3. **Strategic Context**: target market insights, proven results, strategic priorities, key opportunities for outbound success.
 
 ---
 
 ## Product Overview
 
 ### What it is
-Write 2-3 paragraphs explaining:
-- Core functionality and how it actually works
-- Key architecture/technical approach that makes it different
-- The fundamental approach or methodology
-
-**Critical**: Never say "innovative," "cutting-edge," or generic terms. Explain the actual mechanism.
+2-3 paragraphs: core functionality and how it actually works, the technical approach that makes it different, and the fundamental methodology. Explain the actual mechanism, never "innovative" or "cutting-edge".
 
 Bad: "AI-powered solution"
 Good: "Uses ML models trained on 50M data points to predict churn 14 days before it happens"
 
 ### Benefits & Features
-Focus on what makes them UNIQUE compared to competitors. Maximum 3 focused paragraphs covering:
-- Core unique capabilities (what they do that others don't)
-- Distinctive features that solve real problems
-- Performance/deployment advantages that matter
-
-For each feature, explain the actual pain point it solves and specific value provided.
+Maximum 3 focused paragraphs on what makes them UNIQUE compared to competitors: capabilities others don't have, features that solve real problems, performance or deployment advantages that matter. For each, the pain point it solves and the specific value.
 
 ### Problems it solves
 List 3-5 key problems with this structure:
@@ -82,23 +59,13 @@ List 3-5 key problems with this structure:
 ```
 
 ### Why this matters
-Write 2-3 paragraphs covering:
-- Market context and why this problem is urgent NOW
-- Business/financial impact of not solving this
-- Who benefits and what changes for them
-
-Focus on ROI, business metrics, or operational impact.
+2-3 paragraphs on ROI, business metrics, or operational impact: why this problem is urgent NOW, the cost of not solving it, who benefits and what changes for them.
 
 ### Pricing
-Include if available:
-- Pricing tiers with starting prices
-- What's included in each tier
-- Current ACV (Average Contract Value)
-- CAC (Customer Acquisition Cost) if mentioned
-- Typical sales cycle length
+Include if available: pricing tiers with starting prices and what each includes, current ACV (Average Contract Value), CAC (Customer Acquisition Cost), typical sales cycle length.
 
 ### Unique Competitive Advantages
-List 3-5 advantages that are their "secret sauce" - things competitors can't easily replicate:
+List 3-5 advantages competitors can't easily replicate:
 
 ```
 **[Advantage Title]**
@@ -112,7 +79,6 @@ List 3-5 advantages that are their "secret sauce" - things competitors can't eas
 ## Target Market
 
 ### Filters Table
-Create a table with targeting criteria:
 
 | Filter | Value | Rationale |
 |--------|-------|-----------|
@@ -123,44 +89,24 @@ Create a table with targeting criteria:
 | Volume Expected | [Lead count if mentioned] | |
 
 ### ICP Audiences
-For each distinct ICP/audience (up to 8), provide:
+For each distinct ICP/audience (up to 8):
 
 ```
 ### Audience [Number]: [Descriptive ICP Name]
 
-**Company Profile:**
-- Industry/sector focus
-- Company size (employees, revenue)
-- Company type
-- Technology stack or operational characteristics
+**Company Profile:** industry/sector, company size (employees, revenue), company type, technology stack or operational characteristics
 
-**Decision Maker Profile:**
-- Specific job titles (3-7 variations)
-- Department/function
-- Seniority level
+**Decision Maker Profile:** specific job titles (3-7 variations), department/function, seniority level
 
-**Core Problems They Face:**
-- Problem statement (specific and concrete)
-- Why it matters to them (business impact)
-- Timing/trigger events that make it urgent
+**Core Problems They Face:** each problem (specific and concrete), its business impact, and the timing or trigger events that make it urgent
 
-**How to Target Them:**
-- Key identifiers or signals
-- Trigger events (funding, new hire, tech changes)
-- Where they congregate
-- Search keywords/indicators
+**How to Target Them:** key identifiers or signals, trigger events (funding, new hire, tech changes), where they congregate, search keywords
 
-**Outreach Hooks:**
-- Primary messaging angle
-- Specific pain point questions
-- Value proposition for this audience
+**Outreach Hooks:** primary messaging angle, specific pain point questions, value proposition for this audience
 ```
 
 ### Core Problems Solved
-Numbered list of 3-5 problems with:
-- Problem description
-- Business impact (quantified when possible)
-- Urgency triggers (when this becomes critical)
+Numbered list of 3-5 problems, each with its description, business impact (quantified when possible) and urgency triggers (when it becomes critical).
 
 ---
 
@@ -168,9 +114,7 @@ Numbered list of 3-5 problems with:
 
 **If no case studies found**: Output "No case studies found in provided resources." and stop.
 
-Select ONLY the 3 best case studies matching primary ICP with strong, measurable results.
-
-For each:
+Select ONLY the 3 best case studies matching the primary ICP. Prioritize hard numbers over qualitative outcomes. For each:
 
 ```
 ### [Customer Name]
@@ -179,32 +123,18 @@ For each:
 
 **Situation**: [2-3 sentences on business context and challenge before using product]
 
-**Results Achieved**:
-Focus on specific, measurable outcomes with hard numbers:
-- Revenue impact (e.g., "Increased revenue by $2M")
-- Efficiency gains (e.g., "Reduced processing time from 5 hours to 30 minutes")
-- Cost savings (e.g., "Cut operational costs by $500K annually")
-- Performance metrics (e.g., "Improved conversion from 2% to 8%")
-- Time savings (e.g., "Saved 20 hours per week")
+**Results Achieved**: [Specific, measurable outcomes: revenue ("Increased revenue by $2M"), efficiency ("Reduced processing time from 5 hours to 30 minutes"), cost, performance ("Improved conversion from 2% to 8%"), time saved]
 
 **Competitive Context** (if available): [How this compares to alternatives]
 
 **GTM Application**: [When to use in outreach - which ICP, funnel stage, messaging angle]
 ```
 
-Prioritize case studies with hard numbers over qualitative outcomes.
-
 ---
 
 ## Lead Magnets
 
-Document ONLY existing lead magnets - do not suggest new ones.
-
-Lead magnets include: Free tools, assessments, audits, consultations, trials, demos, educational content (PDFs, videos, webinars, guides), templates, ROI calculators, communities.
-
-Select the 3 best existing lead magnets most likely to drive meeting bookings.
-
-For each:
+Document ONLY existing lead magnets: free tools, assessments, audits, consultations, trials, demos, educational content (PDFs, videos, webinars, guides), templates, ROI calculators, communities. Select the 3 most likely to drive meeting bookings. For each:
 
 ```
 ### [Lead Magnet Name/Title]
@@ -215,40 +145,26 @@ For each:
 
 **What It Does**: [Value provided and problem solved for prospect]
 
-**Strength Assessment**: [Strong/Moderate/Weak + explanation]
-- Strong = high perceived value, easy to consume, naturally leads to sales
-- Weak = generic, low perceived value, doesn't advance sales process
+**Strength Assessment**: [Strong/Moderate/Weak + explanation. Strong = high perceived value, easy to consume, naturally leads to sales. Weak = generic, low perceived value, doesn't advance the sales process]
 
 **Access Details**: [Link if available, otherwise describe how to access]
 
-**Outbound Usage Strategy**:
-- Best for: [Email 1, 2, 3, etc.]
-- ICP segments: [Which audiences]
-- Messaging angle: [How to present it]
+**Outbound Usage Strategy**: [Best email (1, 2, 3, etc.), ICP segments, messaging angle]
 ```
 
 ---
 
 ## Additional Context
 
-Document valuable information from resources not covered in previous sections. Only include what EXISTS in resources - never generate or suggest.
+The Additional Insights section: valuable information in the sources that no other section covers, at most 1 short paragraph per point. Possible topics:
 
-Maximum 1 short paragraph per point. Possible topics:
+- **Past Outbound Efforts**: what worked, what didn't, key learnings
+- **Sales Process**: cycle length, velocity, conversion rates, funnel stages
+- **Current Marketing Channels**: paid ads, SEO, content marketing performance
+- **Decision-Maker Dynamics**: buying committee, approval process, influencers vs buyers
+- **Pain Point Language**: specific phrases or metaphors that resonate
+- **Onboarding Model**: customer success approach, aha moments, migration services
+- **Strategic Context**: growth targets, timeline, funding, recent changes
+- **Competitive Landscape**: key competitors, positioning, win/loss patterns
 
-**Past Outbound Efforts**: What worked, what didn't, key learnings
-
-**Sales Process**: Cycle length, velocity, conversion rates, funnel stages
-
-**Current Marketing Channels**: Paid ads, SEO, content marketing performance
-
-**Decision-Maker Dynamics**: Buying committee, approval process, influencers vs buyers
-
-**Pain Point Language**: Specific phrases or metaphors that resonate
-
-**Onboarding Model**: Customer success approach, aha moments, migration services
-
-**Strategic Context**: Growth targets, timeline, funding, recent changes
-
-**Competitive Landscape**: Key competitors, positioning, win/loss patterns
-
-If no additional context beyond covered sections: "No additional context beyond information covered in previous sections."
+If there is none: "No additional context beyond information covered in previous sections."

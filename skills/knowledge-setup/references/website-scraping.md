@@ -1,12 +1,10 @@
 # Website Scraping Skill
 
-Pick the pages of a company website that explain what it sells and to whom, and read them as markdown with your own web tools (a page fetch or a browser), or from page text the user pastes. The pages feed client research, the company knowledge folder, campaign strategy, and copy.
+Pick the pages of a company website that explain what it sells and to whom, and read them as markdown with your own web tools (a page fetch or a browser), or from page text the user pastes. The pages feed client research, the company knowledge files, campaign strategy, and copy.
 
 ## Tools
 
-Use the web tools your agent has: one that fetches a page as markdown or text and, when there is one, a site map or site search. To map a site without one, read the homepage and collect its links, and `/sitemap.xml` when the site has one.
-
-Read one URL per call. For 8 pages it is the simplest and the most reliable path.
+Use the web tools your agent has: one that fetches a page as markdown or text and, when there is one, a site map or site search. To map a site without one, read the homepage and collect its links, and `/sitemap.xml` when the site has one. Read one URL per call.
 
 With no web tool, ask the user for the pages' text or the links they want read, and say that you cannot read the site yourself.
 

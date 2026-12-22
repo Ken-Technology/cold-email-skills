@@ -18,12 +18,12 @@ Use what the conversation already holds. Read only what is missing: `plan.md`, `
 
 ## What the qualifier can see
 
-The qualifier sees ONLY:
+Write criteria on this data ONLY:
 - LinkedIn profile: title, company, location, previous roles, education, skills, summary.
 - Company data: industry, headcount, HQ, description.
 - Website metadata: page title and meta description only.
 
-It does NOT see full site content, tech stack, news, funding, social posts, press, events, or any time-sensitive signal. Every criterion must be checkable against the data above. Rewrite or drop any rule that depends on something else.
+Do NOT count on full site content, tech stack, news, funding, social posts, press, events, or any time-sensitive signal: a lead may carry none of them. Every criterion must be checkable against the data above. Rewrite or drop any rule that depends on something else.
 
 ## Core Principles
 

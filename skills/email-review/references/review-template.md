@@ -1,6 +1,6 @@
 # Review Layout (conversation)
 
-Use this layout when you show a review to a person. When a caller asks for a different output shape, follow the caller.
+Use this layout when you show a review to a person. When a caller asks for another output shape, follow the caller.
 
 ```markdown
 ## Email Review
@@ -38,9 +38,9 @@ Use this layout when you show a review to a person. When a caller asks for a dif
 - Tightening opportunities: [lines that can lose words]
 - Awkward phrasing: [from the read-aloud test]
 - Length and brevity: [any email outside its band or that fails the "30% shorter?" pass, with the tighter rewrite]
-- Spam-word budget: [per email: each spam word as `word (tier)`, or "clean"]
 - One-breath test: [the offer sentence found in Email 1, or REJECT + compressed rewrite]
 - One-on-one favor check: [per email: list test and favor test; any brochure framing or sender-heavy sentences]
+- Spam-word budget: [per email: each spam word as `word (tier)`, or "clean"]
 - AI-tell scan: [lexicon words, dead phrases, or structures found, per email]
 - Voice Card match: [card present? copy in the ICP's language? any outsider phrases?]
 - Greeting check: [any follow-up missing a greeting]
