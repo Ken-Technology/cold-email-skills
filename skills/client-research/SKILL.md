@@ -29,16 +29,15 @@ Read saved files only when they are not already in the conversation: `{workspace
 
 ## Critical Rules
 
-1. **Extract, don't invent**: Only include information present in the sources. Never suggest new ideas or speculate.
-2. **Avoid generic language**: Never use "innovative", "cutting-edge", "AI-powered" without explaining the actual mechanism. Be specific about how things work.
-3. **Quantify when possible**: Include specific metrics, percentages, dollar amounts, time savings. Numbers make content actionable for outbound.
-4. **Include outbound angles**: Every problem, advantage, and lead magnet gets a concrete question or hook for cold email.
-5. **Prioritize by ICP fit**: Pick the case studies, lead magnets, and problems most relevant to the primary target audience.
-6. **Write for dual audiences**: Scannable by humans AND parseable by AI agents. Use consistent headers and structured formats.
+1. **Extract, don't invent**: only what the sources say. Never speculate, and never invent customers, metrics, product claims, or URLs.
+2. **Avoid generic language**: never "innovative", "cutting-edge" or "AI-powered" without the actual mechanism.
+3. **Quantify when possible**: metrics, percentages, dollar amounts, time savings.
+4. **Include outbound angles**: every problem, advantage, and lead magnet in the research document gets a concrete question or hook for cold email.
+5. **Prioritize by ICP fit**: the case studies, lead magnets, and problems most relevant to the primary target audience.
 
 ## Company context
 
-A short summary of the company that every personalization prompt runs with: the AI uses it to understand *who it is writing as* and *who it is writing to*, across ALL current and future campaigns. Write it campaign-agnostic: general enough for any ICP or angle tested later. With a knowledge folder, take Voice & tone from its `voice.md` and Don'ts from its `instructions.md`.
+Every personalization prompt runs with this short summary, so the AI knows *who it is writing as* and *who it is writing to*, across ALL current and future campaigns. Write it campaign-agnostic: general enough for any ICP or angle tested later. With a knowledge folder, take Voice & tone from its `voice.md` and Don'ts from its `instructions.md`.
 
 **Structure (use these exact section headers):**
 
@@ -52,10 +51,10 @@ A short summary of the company that every personalization prompt runs with: the 
 
 **Voice & tone** - 2-3 prescriptive sentences: "Write in [adjectives]. Use [style cues]. Sound like [persona]." Derive it from how the client talks on their website, in meetings, in emails, and add 1-2 phrasing cues when the voice is distinctive ("direct second person, no corporate hedging, occasional dry humor"). If the sources don't establish a voice, write a conservative default ("Professional, plain-English, no jargon").
 
-**Don'ts** (only if applicable, otherwise omit) - Bullets for compliance constraints ("no ROI claims - regulated industry"), explicit client aversions ("client hates the word 'leverage'"), or factual guardrails ("never claim we integrate with Salesforce - we don't").
+**Don'ts** (omit when there are none) - Bullets for compliance constraints ("no ROI claims - regulated industry"), explicit client aversions ("client hates the word 'leverage'"), or factual guardrails ("never claim we integrate with Salesforce - we don't").
 
 **Writing rules:**
-- Extract from sources only. A section without source material gets shorter, never invented.
+- A section without source material gets shorter, never invented.
 - No proof points, metrics, case studies, or customer names (those live in campaign strategy).
 - No campaign-specific angles, offers, CTAs, segmentation criteria, filters, or disqualifiers.
 - First-person plural ("we do X") - this is the client's own voice the AI adopts.
@@ -68,8 +67,6 @@ When a short profile is needed next to the company context:
 - **One-liner**: one plain sentence on what the company does for its buyers. No buzzwords without the mechanism.
 - **Offer**: the primary offer or CTA the site pushes (demo, trial, free audit, etc.) in one short phrase. Leave it empty when the sources show none.
 - **Industry**: a short industry or vertical label ("B2B SaaS", "healthcare staffing"), empty when unclear.
-
-Never invent customers, metrics, product claims, or URLs absent from the sources.
 
 ## Full Research Document
 
@@ -106,15 +103,7 @@ Write `{workspace}/research.md`: a quick-reference summary at the top (structure
 [Only what exists in sources: past outbound, sales process, decision-maker dynamics, pain point language]
 ```
 
-## Quality Checklist
-
-- [ ] Every section comes from source material (or says "Not found in resources")
-- [ ] No speculative or suggested content
-- [ ] Specific metrics where available
-- [ ] Outbound angles are concrete questions, not vague statements
-- [ ] Problems describe actual pain with its business impact
-- [ ] Competitive advantages explain WHY they're hard to replicate
-- [ ] Lead magnets include access details or links when available
+A section with nothing in the sources says "Not found in resources".
 
 ## Save
 

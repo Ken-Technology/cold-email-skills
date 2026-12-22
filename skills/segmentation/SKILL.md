@@ -32,7 +32,7 @@ Never mix A/B arms with criteria segments in one campaign.
 
 ## The Default Segment
 
-- Every campaign has a Default segment, and its folder is always `0 - default/` (literal, no variation). Never rename it.
+- Every campaign has a Default segment, and its folder is always `0 - default/`. Never rename it.
 - Default catches every qualified lead that fits no other segment, plus any lead the assigner is not confident about.
 - Its description is the short general audience description: persona + org type only (e.g. "Financial advisors at independent advisory practices"). No criteria, filters, headcount, geography, value prop, or "doesn't fit the above" wording.
 - Default gets its own sequence like any other segment. Leads that fall through still receive email.

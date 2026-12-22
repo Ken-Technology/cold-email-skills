@@ -1,29 +1,26 @@
 # Spam Words & Deliverability Content Rules
 
-Compiled 2026-07 from 25+ deliverability sources (Google and Microsoft sender guidelines, Spamhaus, Al Iverson's Spam Resource, a 31M-email reply study, and the published spam-word lists of a dozen email and deliverability tools). This file is the single source of truth for spam-word policy across the **email-copywriting** and **email-review** skills.
+The spam-word policy for the **email-copywriting** and **email-review** skills. No code counts these for you: apply the list while drafting and count again in review.
 
-## How to think about this (the reality)
+## How filters read an email
 
-- Filtering is **reputation-first**: authentication, domain reputation, and engagement outweigh content. Content is a distant third at Gmail/Outlook consumer filtering - but it matters more at **corporate B2B gateways** (Proofpoint, Mimecast, Barracuda) which still run SpamAssassin-style static content scoring. Our prospects sit behind those gateways, so content rules still pay.
-- Filters score **clusters and density, not single words**. One flagged word in natural context is fine; three from the same cluster in one sentence, plus a "$" in the subject, is a promotional-intent pattern.
-- **Subject lines are weighted heavier than body** (practitioner consensus: 2-3x), and Microsoft is the quirkiest provider - subject-level flips happen most at Outlook.
-- Follow-ups inside an existing thread offend filters less than the opener.
+Filters score **clusters and density, not single words**. One flagged word in natural context is fine; three from the same cluster in one sentence, plus a "$" in the subject, reads as promotion. Subject lines weigh most, and follow-ups in an existing thread offend less than the opener. Authentication, domain reputation and engagement outweigh content, but the mail gateways of corporate B2B recipients, where most prospects sit, still score the words, so the rules below matter.
 
 ## The budget rule (HARD)
 
-- **NEVER tier: zero occurrences, ever.** These are hard-reject in review.
-- **HIGH tier: aim for zero.** One HIGH word consumes the entire email's spam budget - only keep it when the sentence is genuinely impossible without it.
-- **MEDIUM tier: max 1-2 per email, total.** Remove every one that has a natural alternative; never two from the same cluster in one sentence.
-- **Subject lines: zero words from any tier**, no `$`, `%`, or stacked numbers. Subjects should read like an internal email - 1-3 plain descriptive words.
-- The reviewer counts and reports spam words per email (word + tier).
+- **NEVER tier: zero occurrences, ever.** One is a hard reject in review.
+- **HIGH tier: aim for zero.** One HIGH word spends the email's entire spam budget (a flag in review; two or more is a reject). Keep it only when the sentence is impossible without it.
+- **MEDIUM tier: max 1-2 per email, total** (three or more is a reject). Replace every one that has a natural alternative; never two from the same cluster in one sentence.
+- **Subject lines: zero words from any tier**, no `$`, `%`, or stacked numbers. Subjects should read like an internal email: 1-3 plain descriptive words.
+- The reviewer counts and reports the spam words of each email (word + tier).
 
 ## NEVER tier (hard reject)
 
-**Operator hard bans (standing rules, regardless of filter nuance):**
+**Hard bans, whatever the context:**
 - `free` - reframe: "on us", "You don't need to pay anything", "no invoice", a trial with a date
 - `credit card` (incl. "no credit card required") - just describe how fast they start
 
-**Phishing-adjacent vocabulary** (the fastest content-only route to junk - filters are tuned hardest against credential phishing):
+**Phishing-adjacent vocabulary** (the fastest content-only route to junk):
 - account suspended · verify your account / verify your identity · suspicious activity · new login detected · update required · confirm your details · action required / immediate action required · important update · official message
 
 **Deceptive structure:**
@@ -45,17 +42,17 @@ Compiled 2026-07 from 25+ deliverability sources (Google and Microsoft sender gu
 cost · price · quote · rates · affordable · offer · deal · sale / sales · marketing · outreach · trial · promotion · opportunity · money · income · investment · credit · debt · loans · insurance · mortgage · bonus · profit(s) · ROI · revenue (in a claim) · save · proven · certified · solution · instant · only / now / today (urgency use) · subscribe / opt-in · member · performance · get · chance · return · success · earn · buy · ad · for you
 
 Notes:
-- Vertical exemption: for clients IN finance/insurance/real-estate/lending, the domain vocabulary (insurance, mortgage, loans, investment, rates) is unavoidable - do not contort sentences to dodge it; spend the budget there and keep every other tier clean.
-- Concrete numbers are GOOD copy ("saves teams ~$40k/yr", "7 meetings per 10k contacts") - a single specific figure in the body is fine and persuasive. What scores is repetition of $ figures + urgency + deal language, and any `$`/`%`/number stacking in subject lines.
+- Vertical exemption: for clients IN finance/insurance/real-estate/lending, the domain vocabulary (insurance, mortgage, loans, investment, rates) is unavoidable in the body: do not contort sentences to dodge it, leave these words out of the count, and keep every other tier clean. The exemption is for the body only: a subject line still takes none of these words.
+- Concrete numbers are GOOD copy ("saves teams ~$40k/yr", "7 meetings per 10k contacts"): one specific figure in the body is fine. What scores is repeated $ figures + urgency + deal language.
 
 ## Structural triggers (often stronger than any word)
 
 - ALL CAPS words anywhere · more than one `!` per email · `!!!` / `???`
-- `$`, `%`, numbers, or emoji in subject lines (one emoji in body max, only on an established sending domain)
-- More than 1 link in a first touch (2 absolute max in any email); anchor text must say where the link goes; never URL shorteners (bit.ly etc. carry shared blocklist reputation)
-- Image-heavy HTML, attachments on first touch, hidden text (explicit Google flag)
+- `$`, `%`, stacked numbers, or emoji in subject lines (one emoji in body max, only on an established sending domain)
+- More than 1 link in any email; anchor text must say where the link goes; never URL shorteners (bit.ly etc. carry shared blocklist reputation)
+- Image-heavy HTML, attachments on first touch, hidden text
 - Designed-looking emails. Google recipients (Google Workspace or gmail.com) should get plain text, with no bold, HTML signature, logo or image in the first email; Microsoft recipients (Microsoft 365 or outlook.com) can get the email as written.
-- Formal unsubscribe LINKS in cold email add newsletter-classification signals - use the plain-text opt-out line instead ("If this isn't relevant, just reply and I'll stop emailing")
+- Formal unsubscribe LINKS typed in the copy read as a newsletter: use the plain-text opt-out line instead ("If this isn't relevant, just reply and I'll stop emailing")
 
 ## Safe alternatives (the reach-for list)
 
@@ -81,7 +78,7 @@ Notes:
 
 ## What NOT to worry about (folklore)
 
-- "book a call" / "quick call" / "demo" / "meeting" - on no evidence-based risk list; a reply-rate consideration, not deliverability.
-- Single everyday-B2B words in natural context (problem, here, never, stop, sample, avoid...) - the long 400-word lists are legacy noise; only the tiers above are enforced.
+- "book a call" / "quick call" / "demo" / "meeting": a reply-rate consideration, not deliverability.
+- Single everyday-B2B words in natural context (problem, here, never, stop, sample, avoid...): only the tiers above are enforced.
 - One specific dollar figure in the body of an established sending domain's email.
-- A plain-text opt-out sentence - recommended, not penalized.
+- A plain-text opt-out sentence: recommended, not penalized.

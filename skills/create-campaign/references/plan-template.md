@@ -4,7 +4,7 @@ The plan keeps a single top-level `# {Campaign Name}` H1. That name is the campa
 
 ## Where the plan lives
 
-The plan is `plan.md` at the root of the campaign workspace, `./cold-email/{slug}/plan.md`. The later stages write their own files next to it (`search-strategy.md`, `qualification.md`, `segmentation.md`) and into one folder per segment (`0 - default/`, then `N - {segment-slug}/`), so `plan.md` holds only the plan. Each segment's folder name comes from its name in the plan: lowercase, hyphens for spaces, no special characters. Name each segment the way its folder should read.
+The plan is `./cold-email/{slug}/plan.md`, at the root of the campaign workspace. The later stages write their own files next to it (`search-strategy.md`, `qualification.md`, `segmentation.md`) and into one folder per segment (`0 - default/`, then `N - {segment-slug}/`), so `plan.md` holds only the plan. Each segment's folder name comes from its name in the plan: lowercase, hyphens for spaces, no special characters. Name each segment the way its folder should read.
 
 When a later campaign learns from this one, add an `## Improvement log` section at the end of `plan.md`, with dated entries, newest last.
 
@@ -65,10 +65,7 @@ When a later campaign learns from this one, add an `## Improvement log` section 
 - **Sequence outline**: {2-6 steps, one line each}
 
 ### Segment 2: {Name}
-- **Sub-ICP**: {Who}
-- **Angle**: {How}
-- **Relevant Proof**: {What proof}
-- **Sequence outline**: {Steps}
+[Same four lines, for each further segment]
 ```
 
 ## Percentage mode (sequence A/B test)
@@ -83,7 +80,7 @@ percentage
 
 ### Default Segment (baseline / control arm)
 - **Weight**: 34
-- **Role**: The variant the other arms are measured against. Gets its share of traffic and runs its own sequence.
+- **Role**: The arm the others are measured against. Gets its share of traffic and runs its own sequence.
 
 ### Arm 1: {Name}
 - **Weight**: 33
@@ -91,10 +88,12 @@ percentage
 
 ### Arm 2: {Name}
 - **Weight**: 33
-- **Sequence hypothesis**: {...}
+- **Sequence hypothesis**: {What it tests}
 ```
 
 ## Improvement-driven plan
+
+Same plan, with these parts changed:
 
 ```markdown
 # {Campaign Name} - Iteration [N]

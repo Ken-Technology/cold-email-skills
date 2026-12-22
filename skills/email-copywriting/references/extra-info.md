@@ -1,86 +1,41 @@
 ## Extra Info
 ### Exercises
-_If you actually do this, it will turn your copy from good to great._
+Run these on the draft before review.
 
-1. **Word Reduction Exercise**
-    *   Try to strip 50% of the words (while maintaining sense)
-    *   You might not hit 50%, but you'll get better, tighter copy
-2. **Read Aloud Test**
-    *   Read the entire copy out loud
-    *   Identifies awkward phrasing immediately
-3. **Write Without Adjectives/Adverbs**
-    *   Challenge yourself to create compelling copy using only nouns and verbs
-    *   Forces stronger word choices
-4. **Objection Handling**
-    *   List top 5 reasons someone might say "no"
-    *   Write 1-2 sentences directly addressing each objection within the copy
-5. **"So What?" Test**
-    *   Take every line and ask "So what?"
-    *   If you can't justify it, cut it
-6. **Feature-to-Story Transformation**
-    *   Pick a "boring" feature (e.g., "24/7 customer support")
-    *   Rewrite as mini-story: "At 2AM, your system crashes. You're panicked. Within 3 minutes, our engineer is on the line..."
+1. **Word reduction** - try to strip 50% of the words while keeping the sense.
+2. **Read aloud** - read the entire copy out loud and fix what sounds awkward.
+3. **No adjectives or adverbs** - rewrite with only nouns and verbs, then keep the stronger words.
+4. **Objections** - list the top 5 reasons someone might say "no" and answer each in 1-2 sentences; use the ones that fit.
+5. **"So what?"** - ask it of every line. If you can't justify the line, cut it.
+6. **Feature to story** - turn a "boring" feature (e.g. 24/7 support) into a mini-story: "At 2AM, your system crashes. You're panicked. Within 3 minutes, our engineer is on the line..."
 
 ### Tips
 #### Writing Techniques
-*   Use active voice instead of passive voice
-*   Explain complex products/services using only common, everyday language
-*   Write entire emails using sentences of 15 words or fewer
-*   Hierarchy: Pain points > benefits > features
+*   Active voice, contractions (it's, you'll), common everyday words, no jargon, a 6th-8th grade reading level
+*   Sentences of 15 words or fewer
+*   Pain points > benefits > features
 *   Start sentences with "You" more often than "I" or "We"
-*   Use concrete numbers instead of vague terms ("14 days" not "two weeks")
-*   Replace jargon with simple explanations
-*   Write at a 6th-8th grade reading level for maximum comprehension
-*   Use contractions (it's, you'll) to sound more natural
-*   Include specific timeframes ("3 minutes" vs "quickly")
+*   Concrete numbers and timeframes ("14 days" not "two weeks", "3 minutes" not "quickly")
+*   Concrete nouns and verbs beat "power words": hype adjectives fail the review as AI-tells or spam words (`references/sound-human.md`, `references/spam-words.md`)
 
-#### Advanced Copy Techniques
-*   **Pattern Interrupts:** Break expectations to maintain attention
-*   **Future Pacing:** Help them visualize success after using your solution
-*   **Small Yes:** Make the ask easy to say yes to (a reply, a look at a sample), but still ask for the real offer; a diagnostic question is not a CTA
-*   **Trojan Horse:** Lead with something they want, deliver what they need
-*   **The Damaging Admission:** Admit a small flaw to build trust
+#### Copy Techniques
+*   **Small Yes:** make the ask easy to say yes to (a reply, a look at a sample), but still ask for the real offer; a diagnostic question is not a CTA
+*   **The Damaging Admission:** admit a small flaw to build trust
 *   **Specificity Sells:** "2,847 companies" beats "thousands of companies" - when the number is real
-*   **Social Proof Stacking:** Layer different types of proof (numbers + names + testimonials), all of them real
-
-#### Psychological Triggers
-*   **Loss Aversion:** What they'll miss out on
-*   **Social Proof:** Others are already doing this
-*   **Authority:** Credentials and expertise
-*   **Reciprocity:** Give value first
-*   **Scarcity:** Only when it is true, with the plain reason ("we take 5 clients a quarter"), never "limited spots"
-*   **Curiosity Gaps:** Tease information they want
-*   **Identity:** Align with who they want to be
-
-#### Plain Words
-Concrete nouns and verbs beat "power words". Hype adjectives fail the review as AI-tells or spam words (`references/sound-human.md`, `references/spam-words.md`).
+*   **Social Proof Stacking:** layer numbers, names and testimonials, all of them real
+*   **Scarcity:** only when it is true, with the plain reason ("we take 5 clients a quarter"), never "limited spots"
+*   **Pattern Interrupts:** break expectations to maintain attention
+*   **Future Pacing:** help them picture success after using the solution
+*   **Trojan Horse:** lead with something they want, deliver what they need
+*   **Triggers:** loss aversion (what they'll miss out on), authority (credentials and expertise), reciprocity (give value first), curiosity gaps (tease information they want), identity (align with who they want to be)
 
 ### What NOT to Do
-Don't follow templates blindly. Most cold email templates online range from horrible to average - they sound like obvious cold emails and get ignored.
+Don't follow templates blindly: most cold email templates online sound like obvious cold emails and get ignored.
 
-#### The Offensive Words Rule
-**Never use offensive words.** This is both a spam filter issue and a professionalism issue.
-
-**Important distinction:**
-*   Don't use offensive words does not mean don't offend people
-*   You can be polite while being controversial
-*   You can have controversial opinions that are still agreeable
-*   Be controversial but professional
-
-**The balance:**
-*   Controversial but agreeable opinions - good
-*   Challenging conventional thinking politely - good
-*   Cursing or crude language - bad
-*   Personal attacks or insults - bad
-*   Discriminatory language - bad
-
-**Key principle:** You should be controversial enough to stand out, but agreeable enough that 80-90% of your audience won't be turned off.
+**Never use offensive words**: no cursing, crude language, personal attacks, insults or discriminatory language. They hurt with spam filters and read as unprofessional. A controversial opinion or a polite challenge to conventional thinking is fine: be controversial enough to stand out, but agreeable enough that 80-90% of the audience won't be turned off.
 
 **Opening Mistakes:**
-*   Starting with "I hope this email finds you well"
-*   "Sorry to bother you"
-*   "I know you're busy, but..."
-*   "Just following up"
+*   "I hope this email finds you well", "Sorry to bother you", "I know you're busy, but...", "Just following up"
 *   Company introductions in first line
 *   Praise or a reaction instead of a fact ("impressive", "caught my attention", "I came across") - see the first-line pairs in `references/qa.md`
 *   "Congrats on the raise": a funding round is not a buying event; write to what the money pays for
@@ -89,12 +44,10 @@ Don't follow templates blindly. Most cold email templates online range from horr
 **Body Mistakes:**
 *   Walls of text (paragraphs > 3 lines)
 *   Multiple ideas in one email
-*   Feature dumps without benefits
-*   Generic value props that apply to everyone
-*   Trying to educate before engaging
+*   Feature dumps without benefits, or trying to educate before engaging
+*   Generic value props that apply to everyone, or obviously templated sections
 *   Name-dropping without context
 *   False urgency or fake deadlines
-*   Obviously templated sections
 
 **CTA Mistakes:**
 *   Multiple calls to action
@@ -110,14 +63,10 @@ Don't follow templates blindly. Most cold email templates online range from horr
     *   Right: `Want me to map out how we'd approach your ICP?`
 
 **Tone Mistakes:**
-*   Being too formal/corporate
-*   Excessive exclamation points!!!
-*   ALL CAPS for emphasis
-*   Too many emojis
+*   Too formal or corporate, too casual, arrogant or condescending
+*   Excessive exclamation points, ALL CAPS for emphasis, too many emojis
 *   Desperate language ("Please, please reply")
 *   Guilt-trip closers: a final email that opens with "Last email", "Last one" or "This is my last email to you". Start it with its actual content.
-*   Arrogant or condescending tone
-*   Being too casual/unprofessional
 
 **Technical Mistakes:**
 *   Broken personalization tags {FirstName}
@@ -132,6 +81,5 @@ Don't follow templates blindly. Most cold email templates online range from horr
 *   Sending to generic emails (info@, support@)
 *   Not researching the company
 *   No follow-up sequence planned
-*   Same message to different ICPs
-*   Pitching competitors' clients with same message
+*   Same message to different ICPs, or to a competitor's clients
 *   Blaming the copy for a reply drop before checking how replies were classified

@@ -21,65 +21,58 @@ Never send or launch anything. Removing a variable from `prompts.md` happens onl
 - **Company context:** the `## Company Context` section of `{workspace}/research.md` (its summary when there is none), plus the rest of the research and the client notes in `{workspace}/notes.md`.
 - **Data sources:** what the user's personalization tool gives the AI for each prospect (see Data Source Constraints).
 
-The prompts live in `{segment_folder}/prompts.md`.
-
 ## Live constraints (HARD)
 
 Personalization tools enforce limits like these, and the copy relies on them. Breaking one fails the import or silently breaks the sequence.
 
 | Constraint | Rule |
 |------------|------|
-| Variable name | Title Case plain text (`First Line`, `Subject Line`), no underscores, colons or special characters, **max 30 characters** |
+| Variable name | Title Case plain text (`First Line`, `Role Pain Point`), no underscores, colons or special characters (not `personalized_first_line` or `campaign_name:company_context`), **max 30 characters** |
 | Prompt text | Non-empty, **max 4096 characters**, no `---` line inside |
 | Name uniqueness | Unique after lowercase snake_case normalization (`Subject Line` collides with `subject_line`) |
 | Sequence match | Names match the sequence's `{{Title Case}}` tokens exactly (`{{First Line}}` needs a variable named `First Line`) |
-| One value per LEAD | One prompt produces one value per lead. A token reused in Emails 1-3 sends the same sentence three times (previews often show it filled on Email 1 and blank later - blank means reused, not missing). Distinct openers need distinct names (`First Line`, `Bump First Line`, `Nudge First Line`). Reuse is right only for an identical value, such as `{{Subject Line}}` on every subject. If the copy reuses a body token across emails, flag it back to **email-copywriting** instead of writing one shared prompt. |
+| One value per LEAD | One prompt produces one value per lead, so a token reused in Emails 1-3 sends the same sentence three times (previews show it filled on Email 1 and blank later: blank means reused, not missing). Distinct openers need distinct names (`First Line`, `Bump First Line`, `Nudge First Line`). Reuse is right only for an identical value, such as `{{Subject Line}}` on every subject. If the copy reuses a body token across emails, flag it back to **email-copywriting** instead of writing one shared prompt. |
 
-**Good names:** `First Line`, `Subject Line`, `PS Line`, `Role Pain Point`
-**Bad names:** `personalized_first_line`, `campaign_name:company_context`, `subject_line`
-
-Keep it to 3-5 output variables per email: each one adds processing time, and over-personalizing every email is the most common operator complaint.
+Keep it to 3-5 output variables per email: each one adds processing time, and over-personalizing every email is the most common complaint.
 
 ## Execution Tasks
 
 Run these in order.
 
 ### Task 1: Load context
-- [ ] Confirm the segment folder.
-- [ ] Confirm the data sources the user's tool gives the AI (Inputs). If they don't know, do not stop: use the safe defaults below.
-- [ ] Read `emails_v2.md` and list every `{{Title Case}}` token.
-- [ ] Read the segment's `prompts.md` when it exists.
-- [ ] Load the strategy's AI variables, the company context, research and client notes.
+- [ ] Confirm the segment folder, then read everything under Inputs. When the user does not know their tool's data sources, do not stop: use the safe defaults below.
+- [ ] List every `{{Title Case}}` token in the sequence.
 - [ ] Read the prompt engineering guide: `references/prompt-engineering.md`.
 
 ### Task 2: Draft user prompts (in chat)
-- [ ] Expand each strategy variable (and every sequence token) into a full prompt.
-- [ ] Base Subject Line, First Line, PS Line, Role Pain Point, Industry Context and Company Size Context on the Standard Variable Templates.
-- [ ] Apply the Prompt Customization Rules (no examples in the standard variables).
-- [ ] Use only valid data sources for this campaign.
+- [ ] Expand each strategy variable (and every sequence token) into a full prompt, using only valid data sources for this campaign.
+- [ ] Base Subject Line, First Line, PS Line, Role Pain Point, Industry Context and Company Size Context on the Standard Variable Templates, within the Prompt Customization Rules.
 - [ ] Include a **Subject Line** variable when the sequence uses `{{Subject Line}}`, from the template unless the strategy defined it.
 - [ ] For a variable whose blank output would break the email (usually First Line), plan a **Fallback**: one plain-text sentence, no `|`, `{` or `}`.
 - [ ] Show the full draft to the user for approval. Do not save yet.
 
-### Task 2b: Rewriting steering (optional, recommended)
-- [ ] Pull voice and tone cues from the company context, `research.md`, `emails_v2.md` and `notes.md`.
-- [ ] Draft 2-10 sentences on voice, sentence rhythm, sequence flow or campaign-specific anti-patterns (see Rewriting Instructions).
-- [ ] Do not repeat generic rewriting defaults (no em-dashes, spam words, AI-tells, formatting).
+### Task 2b: Rewriting steering
+- [ ] Optional, recommended when the user's stack rewrites the lines.
+- [ ] Pull voice and tone cues from the company context, `research.md`, `emails_v2.md` and `notes.md`, and draft the paragraph as Rewriting Instructions says.
 
 ### Task 3: Self-review (REQUIRED before saving)
 
-One inline pass in the same turn; apply fixes, then present the revised draft if anything material changed. Checklist: `references/review-workflow.md`.
+One inline pass in the same turn; apply fixes, then present the revised draft if anything material changed. Checklist and priority rules: `references/review-workflow.md`.
 
-Priority: conversation feedback, then client notes, then the strategy's variable set, then the Prompt Customization Rules, then data source constraints (non-negotiable).
+Priority: conversation feedback, then client notes, then the strategy's variable set, then the Prompt Customization Rules. Data source constraints are non-negotiable.
 
 **Reject or fix any prompt that:**
-- references news, press, funding, events, non-LinkedIn social media or blog content;
+- references news, press, funding, events, non-LinkedIn social media, blog content or any other source Data Source Constraints rules out;
 - adds examples to First Line, PS Line or Subject Line (unless heavily customized);
 - uses a PS format other than `PS: ` (not `PS -`, `PS.` or a bare `PS`);
 - adds "Quick question" or typical outreach phrasing to the subject line;
 - rewrites the PS or Subject Line template wholesale (slight changes only);
 - puts lead-variable syntax (`{firstName}`) inside the prompt text;
-- leaves a sequence token without a prompt, or a name that does not match its token.
+- lacks a format and length constraint, or a fallback;
+- leaves a sequence token without a prompt, or has a name that does not match its token;
+- breaks another Live constraint, or names a model.
+
+The set is complete when every strategy variable and every sequence token has a prompt (Subject Line included when used), each variable's location and email(s) match where its token sits, and the steering is 2-10 sentences with no repeated defaults, or left out for the reason Rewriting Instructions gives.
 
 ### Task 4: Write prompts.md (after user approval)
 
@@ -125,7 +118,6 @@ Written: [date]
 - Write **every** sequence token plus Subject Line. When `prompts.md` exists, change only the prompts that changed and keep the rest as they are.
 - `Rewrite`: no for Subject Line and other short keep-as-is outputs, yes for First Line, PS Line and body variables (see Rewriting Instructions).
 - Remove a variable only when the user asked for it, or its token left the sequence and the user agreed. A rename must match a token `emails_v2.md` already has.
-- Confirm: the prompts are in `{segment_folder}/prompts.md`, ready to run in the user's personalization tool or any LLM.
 
 ### Task 5: Test by hand (after writing)
 
@@ -134,6 +126,7 @@ Gate: the user has sample prospects - rows from their list with the data the pro
 - 3 to 5 sample prospects per round, **max 3 rounds**. Run the prompts yourself on the samples the user gives you, or give the user the steps to run them in any LLM: the supporting context once (the Instructions, Company Context, Rules and Email Sequence in `references/prompt-engineering.md`, filled from `research.md` and `emails_v2.md`), then each prospect's data with each prompt.
 - When the user's stack rewrites outputs, run the rewriting steering on the variables with Rewrite yes, and judge the rewritten line: that is what reaches the prospect.
 - Score each round: Pass when every sample is acceptable, Minor when most are, Major when half or fewer are or a problem is systemic. On Minor or Major, fix the pattern, rewrite `prompts.md` (Task 4), and re-test. After round 3 still failing, keep the best version, warn the user and recommend a manual review.
+- To compare models, run the same samples through each. Never name a model in a prompt.
 - Summarize each round in chat; write no results file.
 
 Criteria, quality thresholds, issue patterns and the round summary: `references/live-test.md`.
@@ -210,44 +203,33 @@ Based on LinkedIn company headcount, reference challenges typical to that size. 
 ## Prompt Customization Rules
 
 - **Examples:** none in First Line, PS Line or Subject Line unless heavily customized - examples constrain creativity. Other custom prompts may carry examples when they need a specific structure.
-- **PS Line:** start from the default template and change it only slightly; never write a PS prompt from scratch. Format is always `PS: `.
+- **PS Line:** start from the default template and change it only slightly; never write a PS prompt from scratch. Format is always `PS: ` (not `PS -`, `PS.` or a bare `PS`).
 - **Subject Line:** stay close to the default formula, customize only the campaign angle, never add "Quick question" or outreach clichés.
 - **You may customize:** which LinkedIn or website fields to prioritize, tone, industry context or pain points, length limits.
-- **Do not customize:** the core structure of the First Line, PS Line or Subject Line templates, or the fundamental approach of the standard variables; do not add example outputs that constrain the AI.
+- **Do not customize:** the core structure of the First Line, PS Line or Subject Line templates, or the fundamental approach of the standard variables.
 
 ## Rewriting Instructions
 
 When the user's stack runs a rewriting pass on the personalized lines, its own rewriting prompt carries the defaults (core principles, email flow, style, spam and deliverability rules, formatting) with the company context, the audience and the email sequence, and your **steering paragraph** goes on top as higher-priority custom instructions. You write only that paragraph.
 
-### Rewrite per user prompt
+### Which prompts are rewritten
 
-| Rewrite | Typical use |
-|---------|-------------|
-| no | Subject Line and other short keep-as-is outputs (rewriting them is too risky), very simple or formulaic outputs where consistency matters more than variation |
-| yes | First Line, PS Line, body variables |
-
-Only user prompts with Rewrite yes go through rewriting.
+- Rewrite no: Subject Line and other short or formulaic keep-as-is outputs (rewriting them is too risky).
+- Rewrite yes: First Line, PS Line and body variables. Only these go through rewriting.
 
 ### What to write
 
 Pick 1-3 angles distinctive to this client or segment: voice and tone (punchy, technical, warm, dry, founder-to-founder); sentence structure and rhythm; how personalized lines hand off into this segment's body copy; campaign-specific anti-patterns ("don't sound like a recruiter"); how much the rewrite should show research.
 
-**Do not write:** the injected defaults (em-dashes, spam words, "I noticed", exclamation marks, formatting), long justifications, or output examples.
+**Do not write:** the defaults (em-dashes, spam words, "I noticed", exclamation marks, formatting), long justifications, or output examples.
 
-**Length and style:** 2-10 sentences (3-6 is the sweet spot), conversational prose, not bullets. The rewriter picks up the instruction's own tone.
+**Length and style:** 2-10 sentences (3-6 is the sweet spot), conversational prose, not bullets: the rewriter picks up its tone.
+Leave it out only when the campaign has no distinctive voice or flow need.
 
 **Example:**
 ```
 Make it sound as cool as possible. Show you've researched them. Use shorter sentences like I'm doing now. Better to have 2 shorter punchy sentences instead of 1 long boring one. Use power words. Sound human.
 ```
-Six sentences, conversational, covering voice, rhythm and research signaling, with no defaults repeated.
-
-**When to omit:** only when the campaign has no distinctive voice or flow need. In practice most campaigns benefit from 2-3 sentences, so include them by default.
-
-## Models
-
-- Write prompts that work on any capable model; never name a model in a prompt.
-- When the user wants to compare models, run the same samples through each in Task 5.
 
 ## Chat draft shape (for approval)
 
@@ -257,19 +239,6 @@ Show the draft in the `prompts.md` shape from Task 4, before you write the file.
 
 - **Auto-proceed:** minor test fixes (length limits, small wording); a pass on the first round.
 - **Pause for approval:** the first draft before writing; major rewrites (data sources, restructured variables); removing or renaming a variable; a third test round with persistent issues.
-
-## Quality checklist (before saving)
-
-- [ ] Every strategy variable and every live-sequence `{{Title Case}}` token has a prompt; Subject Line included when used
-- [ ] Names Title Case, max 30 chars, unique after snake_case normalization, matching the tokens
-- [ ] Each variable's location and email(s) match where its token sits in the sequence
-- [ ] No body token reused across emails (one value per lead)
-- [ ] Prompt text max 4096 chars, no `---` line, no lead-variable syntax
-- [ ] Valid data sources only (enrichments or safe defaults)
-- [ ] Clear format and length constraints and a fallback in every prompt
-- [ ] Rewrite plan: no for Subject Line, yes for First Line, PS Line and body variables
-- [ ] Rewriting steering 2-10 sentences, no repeated defaults, or deliberately omitted
-- [ ] No hard-coded model ids
 
 ## Edit mode
 
@@ -288,21 +257,6 @@ When asked to improve existing prompts (`mode: "edit"`, analytics or feedback):
 | An underperforming email (analytics) | Check which prompts that email uses and whether personalization helps or hurts there |
 
 Weak output usually has one of three causes: the campaign lacks the enrichment a prompt leans on, the prompt is vague, or rewriting is off. Check them in that order before rewriting prompts wholesale.
-
-## Errors
-
-| Error | Action |
-|-------|--------|
-| Enrichments unreadable or empty | Use the safe default sources; continue |
-| Name or length validation on save | Fix names (Title Case, max 30) or prompt length (max 4096); re-approve if the change is material |
-
-## Resources
-
-Each one is in `references/`:
-
-- `prompt-engineering.md` - prompt anatomy, what the system prompts already say, the variable fields, creative variables, complete example, common mistakes
-- `review-workflow.md` - self-review checklist and priority rules
-- `live-test.md` - hand test runs, criteria, issue patterns, revision loop, other prompts, round summary
 
 ## Confirm
 

@@ -18,7 +18,7 @@ Use this structure for the summary section at the top of the workspace file `res
 
 > If you met {primary ICP - role at company type} in an elevator with {Company Name}, what should you say in a couple seconds to make them really hooked?
 
-{1-3 sentences. Plain English, no buzzwords. Lead with the specific pain or outcome that hits hardest for the ICP, then the mechanism. Should feel like something you'd actually say out loud.}
+{1-3 sentences you'd actually say out loud. Plain English, no buzzwords. Lead with the pain or outcome that hits hardest for the ICP, then the mechanism.}
 
 ---
 
@@ -26,7 +26,7 @@ Use this structure for the summary section at the top of the workspace file `res
 
 {Paragraph 1: Business overview - what they do, who they serve, market position, core value proposition}
 
-{Paragraph 2: Differentiation - key differentiators, unique approach, how they win deals, competitive advantages}
+{Paragraph 2: Differentiation - unique approach, how they win deals, competitive advantages}
 
 {Paragraph 3: Strategic context - target market insights, proven results, key opportunities for outbound success}
 
@@ -44,11 +44,8 @@ Use this structure for the summary section at the top of the workspace file `res
 
 ## Core Problems Solved
 
-- **{Problem 1}**: {Brief description with quantifiable business impact}
-- **{Problem 2}**: {Brief description with quantifiable business impact}
-- **{Problem 3}**: {Brief description with quantifiable business impact}
-- **{Problem 4}**: {Optional - if highly relevant}
-- **{Problem 5}**: {Optional - if highly relevant}
+- **{Problem}**: {Brief description with quantifiable business impact}
+{3 problems, up to 5 when highly relevant}
 
 ---
 
@@ -56,9 +53,7 @@ Use this structure for the summary section at the top of the workspace file `res
 
 | Asset | Type | Best For |
 |-------|------|----------|
-| {Lead Magnet 1} | {Type: Tool/Guide/Trial/etc.} | {Target ICP or use case} |
-| {Lead Magnet 2} | {Type} | {Target ICP or use case} |
-| {Lead Magnet 3} | {Type} | {Target ICP or use case} |
+| {Lead magnet, top 3} | {Type: Tool/Guide/Trial/etc.} | {Target ICP or use case} |
 
 ---
 
@@ -66,9 +61,7 @@ Use this structure for the summary section at the top of the workspace file `res
 
 | Customer | Result |
 |----------|--------|
-| {Customer 1 - Industry/Type} | {Key metric: e.g., "2x revenue in 6 months"} |
-| {Customer 2 - Industry/Type} | {Key metric: e.g., "Reduced costs by 40%"} |
-| {Customer 3 - Industry/Type} | {Key metric: e.g., "Saved 20 hrs/week"} |
+| {Customer - Industry/Type, top 3} | {Key metric: e.g., "2x revenue in 6 months"} |
 
 ---
 
@@ -82,12 +75,8 @@ Use this structure for the summary section at the top of the workspace file `res
 
 ## Guidelines
 
-1. **Preserve existing metadata**: If research.md already exists, keep the created date and owner from the original file.
-
-2. **Be specific, not generic**: Avoid buzzwords like "innovative" or "cutting-edge". Use concrete descriptions of what the company does.
-
-3. **Quantify when possible**: Include specific metrics, percentages, or dollar amounts in problems and case studies.
-
-4. **Prioritize by ICP fit**: Select the top 3 assets and case studies most relevant to the primary target audience.
-
-5. **Keep it scannable**: This section is for quick reference. Full details belong in the comprehensive research below it in the same file.
+1. **Preserve existing metadata**: when research.md already exists, keep its created date and owner.
+2. **Be specific**: concrete descriptions of what the company does, never "innovative" or "cutting-edge".
+3. **Quantify when possible**: metrics, percentages, or dollar amounts in problems and case studies.
+4. **Prioritize by ICP fit**: the top 3 assets and case studies most relevant to the primary target audience.
+5. **Keep it scannable**: full details belong in the research below it in the same file.

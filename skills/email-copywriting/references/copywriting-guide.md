@@ -1,15 +1,10 @@
 # Writing for the campaign's goal
 
-How the funnel type changes the copy. The block-by-block tactics (formatting, hooks, body, social proof, risk reversal, CTAs, signature, PS) live in `references/email-copywriting-tactics.md`, and the hard rules (lint contract, word bands, CTA, signature) in **email-copywriting** itself; both win on any conflict with this file.
+How the funnel type changes the copy. The block-by-block tactics are in `references/email-copywriting-tactics.md` and the hard rules (lint contract, word bands, CTA, signature) in **email-copywriting** itself; both win on any conflict with this file.
 
 ## Build outward from the value proposition
 
-Before choosing a technique, start from the one-sentence offer and expand it:
-
-*   What angles can I put on this?
-*   Which case studies support it?
-*   Which social proof building blocks can I use?
-*   Then compress each one back to its fewest words. Expansion finds the material; compression ships it.
+Start from the one-sentence offer. List the angles you can put on it, the case studies that support it and the social proof you can use, then compress each one back to its fewest words.
 
 ## Funnel types
 
@@ -23,7 +18,7 @@ The email earns a click on an asset (a lead magnet, a report, a tool, a video).
 - Future pace the experience ("You'll see...", "Takes about an hour...")
 - Frame the asset as frictionless: no commitment, instant access, self-guided
 - Lead with the problem the asset solves, not the product
-- Links should feel earned, not pushed. The CTA link is the email's one link, so the signature company name stays plain in that email
+- The CTA link is the email's one link, so the signature company name stays plain in that email
 - Pattern interrupts to stand out from generic outreach
 
 ### Reply-based
@@ -32,7 +27,7 @@ The email earns a reply that starts a sales conversation.
 
 - Short and conversational: it should feel like a quick personal message
 - Lead with the strongest benefit and the strongest ask from Email 1
-- Offer positioning: make it feel irresistible and low-risk, without spam-tier words
+- Make the offer feel irresistible and low-risk, without spam-tier words
 - Questions that invite a real answer (yes/no or either/or), never rhetorical
 - One idea per email; don't overexplain
 
@@ -42,14 +37,13 @@ The sequence tells one true story, usually the founder's, and earns a reply thro
 
 - A story arc that builds across emails: each email is a chapter
 - Vulnerability and peer-to-peer tone over authority
-- May sit at the top of the word bands
 - Only when there is a truly compelling, true story to tell. Never invent one
 
 ## Where to aim inside the word bands
 
-The bands are the same for every funnel type: Email 1 50-80 static words, follow-ups 30-60, one value-stack email up to ~100. Static words exclude the greeting, AI-variable lines and the signature. The funnel type only says where to aim inside them:
+The bands are the same for every funnel type (static words: not the greeting, AI-variable lines or signature), and one value-stack email may reach ~100. The funnel type only says where to aim inside them:
 
-| Funnel type | Email 1 | Follow-ups |
+| Funnel type | Email 1 (band 50-80) | Follow-ups (band 30-60) |
 |-------------|---------|------------|
 | Click-based | 60-80 static words | 40-60 |
 | Reply-based | 50-65 | 30-45 |

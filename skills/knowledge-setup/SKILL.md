@@ -5,7 +5,7 @@ description: "Set up a company knowledge folder as plain markdown files: company
 
 # Knowledge setup
 
-The knowledge folder is what your agent knows about a company: what it sells, its offer and prices, who it sells to, its proof and competitors, and how its people write. It is plain markdown files on the user's machine, kept next to their campaign folders, so every campaign starts from the same facts: **client-research** reads it when it writes a campaign's `research.md`, and every campaign skill after it reads that.
+The knowledge folder is what your agent knows about a company: what it sells, its offer and prices, who it sells to, its proof and competitors, and how its people write. It is plain markdown files on the user's machine, next to their campaign folders: **client-research** reads it when it writes a campaign's `research.md`, and every campaign skill after it reads that.
 
 This skill writes the folder and keeps it true. It writes files only: no account, no API keys, nothing sent anywhere.
 
@@ -35,11 +35,11 @@ Default `./knowledge/` under the current directory, next to `./cold-email/`; use
 
 ## Rules
 
-- **Extract, never invent.** Every fact in a file comes from a source you can name: the website, a call, a document, or the person's words in this conversation. Never invent a price, a customer, a result or a number. A gap stays a gap: write it as an open question and ask.
+- **Extract, never invent.** Every fact in a file comes from a source you can name: the website, a call, a document, or the person's words in this conversation. Never invent a price, a customer, a result or a number: write a gap as an open question and ask.
 - **Cite what people want.** A rule about how the company writes, or a claim about what a client wants, carries its source: who said it, where and when ("Dana, kickoff call, 2026-10-14"). With no source, ask; never fill the gap from a ticket's or an issue's claim.
 - **A yes before each write.** Show what you will write, file by file, and save after the person agrees. A yes to the pricing file covers that file, not the folder.
-- **Read, then write.** Read a file before you change it. When it changed since you read it (the person or someone else edited it), read it again, merge, show the person, save.
-- **Edit sections, keep files.** Change the one section that changed and leave the rest. A restructure rewrites the same file, never a delete and a new file. When the folder sits in a git repo, its history keeps every version.
+- **Edit sections, keep files.** Change the one section that changed and leave the rest. A restructure is a new version of the same file, never a delete and a new file.
+- **Read, then write.** Read a file before you change it. When it changed since you read it, read it again, merge, show the person, save.
 - **Keep secrets out.** Never write a password, an API key or a private link into these files: people share and commit them.
 - This skill never sends, launches, or changes a campaign's schedule or volume. A person approves every send and launch.
 
@@ -67,7 +67,7 @@ The folder holds the company-wide files. Aim for:
 2. For each file: when it exists, read it and update only the sections that changed. Otherwise write it in the shape below. Proof and competitor files go in `proof/` and `competitors/`, one file each, named by a short slug (`proof/acme-logistics.md`).
 3. Keep `company-overview.md` short and plain: it is the first thing **client-research** reads when it writes a campaign's research.
 
-Each file opens with its name and the date it was last checked, then short sections. Every fact carries its source and date; a gap is an open question, never a guess:
+Each file opens with its name and the date it was last checked, then short sections. Every fact carries its source and date:
 
 ```markdown
 # Pricing
@@ -86,7 +86,7 @@ A proof file holds the customer, the problem, the result with its numbers, and t
 
 ## Step 3: The website
 
-Read the pages that say what the company sells and to whom - home, product or service pages, pricing, customers or case studies, about - following `references/website-scraping.md`: with your own web tools, or page text the person pastes. Skip blog posts, careers and legal pages. Each fact goes into its file with the page and the date you read it as its source; a price goes into `pricing.md` exactly as the page states it.
+Read the pages that say what the company sells and to whom - home, product or service pages, pricing, customers or case studies, about - with your own web tools, or page text the person pastes, as `references/website-scraping.md` says. Skip blog posts, careers and legal pages. Each fact goes into its file with the page and the date you read it as its source; a price goes into the pricing file exactly as the page states it.
 
 ## Step 4: Voice and Instructions
 
@@ -96,18 +96,17 @@ Read the pages that say what the company sells and to whom - home, product or se
 
 ## Step 5: Calls and documents
 
-- **Calls:** a transcript or recap the person gives you (a file path or pasted text) is a source like the website. Take out facts, proof, objections and voice rules, each cited by the call's name and date ("Kickoff with Acme, 2026-10-14"). `Name: words` lines tell you who said what: a voice rule comes from the company's own people, not from the prospect.
+- **Calls:** a transcript or recap the person gives you is a source like the website. Take out facts, proof, objections and voice rules, each cited by the call's name and date ("Kickoff with Acme, 2026-10-14"). `Name: words` lines tell you who said what: a voice rule comes from the company's own people, not from the prospect.
 - **Documents:** decks, one-pagers and case studies the person points you to. Read them the same way and cite each by its file name.
 - Leave the sources where they are. The folder holds what you took from them, with the citation.
 
 ## Step 6: Check and hand off
 
-1. Read the folder back the way a campaign skill will: overview, ideal customer profile, pricing, proof, competitors, voice, instructions. Check that nothing is wrong, stale or without a source.
+1. Read the whole folder back. Check that nothing is wrong, stale or without a source.
 2. Report in a few lines: each file you wrote or changed, with its path.
 3. List the open questions you left as gaps: a price you could not confirm, a competitor with no source.
 4. Name what comes next: **client-research** writes a campaign's `research.md` from this folder, and **create-campaign** builds a whole campaign on top of it.
 
 ## What this skill does not do
 
-- It writes markdown files and nothing else: it never sends, uploads or syncs anything.
 - It does not read a mailbox, a CRM or a call recorder on its own, and does not watch the website for changes. Bring it the sources, or run it again when they change.

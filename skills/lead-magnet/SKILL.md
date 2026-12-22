@@ -5,7 +5,7 @@ description: Propose lead magnets a company can actually deliver, for click-base
 
 # Lead Magnet Skill
 
-Ideate and design lead magnets that attract ideal customers and make them more likely to buy the client's core offering. Supports both click-based campaigns (landing pages, downloads) and reply-based campaigns (free trials, guarantees, done-for-you).
+Design lead magnets that attract the client's ideal customers and make them more likely to buy the core offer, for click-based campaigns (landing pages, downloads) and reply-based ones (trials, guarantees, done-for-you).
 
 This is the optional offer stage of the campaign workflow (**create-campaign**, also installed as **cold-email-campaign**): run it before the plan when the client has no strong offer, or when the user asks for offer ideas. This skill designs the lead magnet; the client builds it on their own site or in their own tools.
 
@@ -15,69 +15,43 @@ This is the optional offer stage of the campaign workflow (**create-campaign**, 
 
 ## The rule: only real lead magnets reach copy
 
-A concept from this stage is a recommendation until the client has built it and confirmed it is live. campaign-planning, campaign-strategy and email-copywriting reference or link a lead magnet only when it really exists. Never invent a guarantee, a price, a trial length, a result or a statistic: every one comes from the client's research or the client.
+A concept is a recommendation until the client has built it and confirmed it is live. campaign-planning, campaign-strategy and email-copywriting reference or link a lead magnet only when it really exists. Never invent a guarantee, a price, a trial length, a result or a statistic: every one comes from the client's research or the client.
 
 ## Core Philosophy
 
-> "Give Away The Secrets, Sell The Implementation"
-
-The marketplace judges everything you offer - free or not. You can never provide too much value, but you can provide too little. The lead magnet should provide so much value that people feel obligated to pay. The goal is to provide more value than the cost of the core offer before they've bought it.
+Give away the secrets, sell the implementation: the lead magnet should be worth more than the core offer costs, before the prospect buys anything.
 
 ## Two Campaign Types
 
-Every lead magnet must be designed for one of these funnel types:
+Design every lead magnet for one of these funnels:
 
-### Click-Based (Landing Page Funnel)
-- **Flow**: Cold email -> Click link -> Landing page -> Download/signup -> Nurture sequence
-- **Best for**: SaaS products, digital tools, content-driven offers
-- **Lead magnets**: Calculators, guides, scorecards, free tools, AI apps, templates
-- **Email goal**: Clicks
-- **End goal**: Sign-ups, downloads, free trial activations
+| | Click-Based (Landing Page Funnel) | Reply-Based (Conversation Funnel) |
+|---|---|---|
+| **Flow** | Cold email -> click -> landing page -> download or signup -> nurture sequence | Cold email -> interested reply -> sales conversation -> close |
+| **Best for** | SaaS products, digital tools, content-driven offers | Services, agencies, high-touch B2B, done-for-you offers |
+| **Lead magnets** | Calculators, guides, scorecards, free tools, AI apps, templates | Free trials with guarantee, done-for-you samples, audits, strategy sessions |
+| **Email goal** | Clicks | Positive replies |
+| **End goal** | Sign-ups, downloads, free trial activations | Meetings booked, demos, pilot projects |
 
-### Reply-Based (Conversation Funnel)
-- **Flow**: Cold email -> Reply with interest -> Sales conversation -> Close
-- **Best for**: Services, agencies, high-touch B2B, done-for-you offers
-- **Lead magnets**: Free trials with guarantee, done-for-you samples, audits, strategy sessions
-- **Email goal**: Positive replies
-- **End goal**: Meetings booked, demos, pilot projects
-
-**Key insight**: Reply-based lead magnets are the offer itself embedded in the email. No landing page needed - the value proposition IS the lead magnet.
+A reply-based lead magnet is the offer itself, written into the email: it needs no landing page.
 
 ## Five Qualities Scoring Framework
 
-Score every lead magnet concept 1-5 on each quality. Minimum average score of 3 to recommend.
+Score every concept 1-5 on each quality. Recommend it only at an average of 3 or more.
 
-| Quality | Description | Score Guide |
-|---------|-------------|-------------|
-| **Solves Narrow Problem** | Addresses a specific pain point the target persona faces daily | 5 = Daily pain, measurable cost. 1 = Vague, nice-to-have |
-| **Scalable** | Can be delivered to unlimited prospects without manual customization | 5 = Fully automated. 1 = Requires 1:1 manual work per lead |
-| **Quick to Consume** | Provides value within minutes, not hours | 5 = Instant value (< 5 min). 1 = Requires hours of setup |
-| **Reveals Bigger Problem** | Once solved, it naturally leads to the client's core offering | 5 = Clear "aha" moment. 1 = No connection to product |
-| **Data-Driven** | Uses specific metrics and insights that resonate with B2B buyers | 5 = Personalized data/benchmarks. 1 = Generic advice |
+| Quality | 5 | 1 |
+|---------|---|---|
+| **Solves Narrow Problem** | A specific daily pain of the persona, with a measurable cost | Vague, nice-to-have |
+| **Scalable** | Fully automated for unlimited prospects | 1:1 manual work per lead |
+| **Quick to Consume** | Instant value (< 5 min) | Hours of setup |
+| **Reveals Bigger Problem** | Clear "aha" moment that leads to the core offer | No connection to the product |
+| **Data-Driven** | Personalized data or benchmarks | Generic advice |
 
 ## Lead Magnet Types by Tier
 
-### Tier 1: Problem Revealers
-Diagnose issues the prospect doesn't fully realize. Best for problems that worsen over time.
-- Audits, assessments, benchmarking tools
-- Scorecards, maturity assessments
-- AI-powered competitive analysis
-- Custom report generators
-
-### Tier 2: One-Step Solutions
-Solve one piece of a multi-step process. Perfect for complex B2B workflows.
-- Templates, calculators, single-feature tools
-- Single-purpose apps (beautiful tools that do one job)
-- Chrome extensions, Slack/Teams bots
-- Workflow automation templates
-
-### Tier 3: Samples & Trials
-Limited access to the core offering. Ideal for recurring solutions to recurring problems.
-- Free trials (14/30-day, usage-based)
-- Freemium plans
-- "Done For You" samples (process one file/task free)
-- Done-for-you setup (free implementation of one feature)
-- AI prototype access (early access to experimental features)
+- **Tier 1: Problem Revealers** diagnose an issue the prospect doesn't fully see; best for problems that worsen over time. Audits, assessments, benchmarking tools, scorecards, AI-powered competitive analysis, custom report generators.
+- **Tier 2: One-Step Solutions** solve one piece of a multi-step process; best for complex B2B workflows. Templates, calculators, single-purpose apps, Chrome extensions, Slack/Teams bots, workflow automation templates.
+- **Tier 3: Samples & Trials** give limited access to the core offer; best for recurring problems. Free trials (14/30-day, usage-based), freemium plans, "Done For You" samples (one file or task free), done-for-you setup of one feature, AI prototype access.
 
 ## Performance Ratings Summary
 
@@ -91,26 +65,22 @@ From tested lead magnet performance data:
 | 2-star | Calculator with Benchmarks, State of Industry Report, Trend Prediction Report, Ultimate Guide/Ebook, Curated Toolkit/Resource Library |
 | 1-star | Templates, PDF Checklist, Optimization Toolkit, Expert Interview Series, Quick Start Blueprint, ROI Calculator, Process Automation Scripts, Team Productivity Audit |
 
-**Rule of thumb**: Aim for 4-star or above. 3-star is acceptable if the client's constraints demand it. Below 3-star requires strong justification.
-
-See `references/lead-magnet-guide.md` for the full 37-idea table with descriptions.
+Aim for 4-star or above. 3-star is acceptable when the client's constraints demand it. Below 3-star needs strong justification.
 
 ## Advanced Strategies
 
-Full playbook with more examples: `references/lead-magnet-guide.md`.
-
-- **Trojan Horse**: a tool that works alone but 10x better with the client's product (a project template that shines inside their PM tool). The free tool creates desire for the full platform.
-- **Habit Builder**: a daily-use tool that builds a habit leading to the product (a standup bot that outgrows into the full collaboration platform). Frequency of use drives conversion.
-- **Predictive Power Play**: AI/ML that predicts problems before they happen (churn model, revenue forecast, technical debt calculator). Analyze current state -> predict issues -> position the product as the solution.
-- **AI Employee Preview**: an AI agent that does real work (AI SDR booking meetings, AI analyst writing reports). Upgrade path: more agents, more capabilities, full platform.
-- **Network Effect Play**: a lead magnet that gets more valuable as more people use it (benchmarks built from anonymous user data). Each new user makes it better for everyone.
+- **Trojan Horse**: a free tool that works alone but 10x better with the client's product.
+- **Habit Builder**: a daily-use tool the prospect outgrows into the product.
+- **Predictive Power Play**: AI that predicts a problem before it happens, with the product as the solution.
+- **AI Employee Preview**: an AI agent that does real work; the upgrade is more agents or the full platform.
+- **Network Effect Play**: gets more valuable as more people use it (benchmarks built from anonymous user data).
 
 ## Hook Formulas
 
-Use these patterns to create urgency in the email promoting the lead magnet:
+For the email that promotes the lead magnet:
 
 1. **The Shocking Stat**: "[X]% of [target] lose $[Y] annually due to [problem]"
-2. **The Comparison**: "Companies using [old way] are 73% less efficient than those using [new way]"
+2. **The Comparison**: "Companies using [old way] are [X]% less efficient than those using [new way]"
 3. **The Hidden Cost**: "The average [persona] doesn't realize they're wasting [time/money] on [problem]"
 4. **The Competitive Intelligence**: "Your competitors are already [doing X] - here's how to catch up in 5 minutes"
 5. **The Compliance Urgency**: "New [regulation] means you need to [action] by [date] or face [consequence]"
@@ -119,72 +89,45 @@ Fill the brackets only with numbers and facts from the client's research or a so
 
 ## Reply-Based Design Principles
 
-For service/agency offers where the lead magnet is embedded in the cold email itself:
+For service and agency offers, where the lead magnet sits in the cold email itself:
 
-### Done-For-You Samples
-- Offer to do a small piece of work for free as proof of capability
-- Must be specific enough to show expertise, small enough to be scalable
-- Example (an outbound agency): "We'll send personalized emails to 5,000 of your ideal clients - if you don't get 20+ meetings in 90 days, you don't pay"
-- Offer a guarantee only when the client offers it, with the client's own numbers and terms
-
-### Guarantee Structures
-- Performance guarantee: "X results or you don't pay"
-- Time-limited guarantee: "Results in Y days or money back"
-- Risk reversal: "We cover setup costs, you only pay for results"
-- The guarantee IS the lead magnet - it removes the objection
-
-### Free Trial Frameworks
-- Pilot project: Do a small scope for free, full engagement if they like it
-- Limited access: Give access to one feature/module for free
-- Time-boxed: Full access for limited period
-
-### Risk Reversal Patterns
-- Move ALL risk from buyer to seller
-- Make the "worst case scenario" clearly defined and acceptable
-- Stack guarantees when possible (performance + timeline + satisfaction)
+- **Done-For-You Samples**: a small piece of work for free as proof. Specific enough to show expertise, small enough to scale.
+- **Guarantee Structures**: performance ("X results or you don't pay"), time-limited ("Results in Y days or money back") or risk reversal ("We cover setup costs, you only pay for results"). The guarantee IS the lead magnet: it removes the objection. Offer one only when the client offers it, with the client's own numbers and terms.
+- **Free Trial Frameworks**: a pilot project (small scope free, full engagement if they like it), limited access (one feature or module), or time-boxed full access.
+- **Risk Reversal Patterns**: move ALL risk from buyer to seller, make the worst case clearly defined and acceptable, and stack guarantees when possible (performance + timeline + satisfaction).
 
 ## Workflow
 
 ### Step 1: Understand Client
 
-Load all available client data:
 - Read `research.md` in the campaign workspace - ICP, value prop, current offers, pain points, proof
 - Read `lead-magnets.md` there, when it exists - lead magnets already designed, and each one's status
 - Read what the user gave you - existing lead magnets, case studies, offers tested in earlier campaigns and how they did
 
 ### Step 2: Load Reference Material
 
-- Read `references/lead-magnet-guide.md` for full performance rankings and idea bank
+Read `references/lead-magnet-guide.md`: all 37 ideas with the campaign type each fits, ideas per industry, the strategy playbook and reply-based offer templates.
 
 ### Step 3: Assess Existing Lead Magnets
 
-- What does the client already have? (case studies, tools, PDFs, free trials)
-- What has been tested in past campaigns? What worked?
-- What gaps exist?
+What does the client already have (case studies, tools, PDFs, free trials)? What was tested in past campaigns, and what worked? What is missing?
 
 ### Step 4: Generate Concepts
 
-Generate 3-5 lead magnet concepts. For each:
-- Include both click-based AND reply-based options (minimum 1 of each)
-- Score against the Five Qualities framework
-- Match to the client's resources and capabilities
-- Consider implementation effort vs. expected impact
+Generate 3-5 concepts, at least 1 click-based and 1 reply-based. For each:
+- Score it against the Five Qualities
+- Match it to the client's resources, and weigh build effort against expected impact
 - Plan the build in the client's brand and voice: every page, PDF or tool a prospect sees carries the client's logo, colors and fonts, and reads like the client's own website
 
 ### Step 5: Get User Input
 
-Present concepts to the user with scores and rationale. Ask:
-- Which concepts align with the client's capabilities?
-- Does the client have resources to build/deliver this?
-- Any client preferences or constraints?
+Show the concepts with scores and rationale. Ask which ones fit the client's capabilities, whether the client has the resources to build and deliver them, and about any preferences or constraints.
 
 ### Step 6: Detail Selected Concepts
 
-For selected concepts, produce the full output format (see below).
+Write each selected concept in the output format below.
 
 ## Output Format
-
-For each recommended lead magnet, output:
 
 ```markdown
 ## Lead Magnet [N]: [Title]
@@ -224,24 +167,13 @@ For each recommended lead magnet, output:
 
 ## Integration with Other Skills
 
-This skill feeds into the campaign workflow:
-
 ```
 client-research -> lead-magnet -> campaign-planning -> campaign-strategy -> email-copywriting
 ```
 
-### Feeding into campaign-planning
-- The plan's Offer and CTA come from this stage's recommendations, once the client agrees to the offer
-- If multiple lead magnets are recommended, campaign-planning can test them across campaigns
-
-### Feeding into campaign-strategy
-- The selected lead magnet informs the funnel type (click-based vs reply-based)
-- Campaign strategy email sequence blueprint references the lead magnet in CTAs
-
-### Feeding into email-copywriting
-- The hook formula and email integration notes guide how the copy references the offer
-- Click-based: Email drives to landing page with lead magnet (only once the page is live)
-- Reply-based: Lead magnet value proposition is embedded in email body
+- **campaign-planning**: the plan's Offer and CTA come from these recommendations, once the client agrees to the offer. It can test several lead magnets across campaigns.
+- **campaign-strategy**: the selected lead magnet sets the funnel type and appears in the blueprint's CTAs.
+- **email-copywriting**: the hook and the email integration notes guide the copy. A click-based email links to the landing page only once the page is live.
 
 ## Output Handling
 
@@ -249,4 +181,4 @@ client-research -> lead-magnet -> campaign-planning -> campaign-strategy -> emai
 
 **Standalone, or ideas only:** present the output in the chat.
 
-Then tell the user which concepts are recommended and why.
+Then tell the user which concepts you recommend and why.

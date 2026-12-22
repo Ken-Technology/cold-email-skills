@@ -5,9 +5,8 @@ Details for Task 5 of **prompt-writer**: testing the written prompts by hand on 
 ## When it runs
 
 All of these hold:
-- `prompts.md` is written for the segment;
+- `prompts.md` is written for the segment, with at least one `to_output: true` prompt;
 - the user has sample prospects with the data the prompts read (LinkedIn profile, company page, website text);
-- at least one `to_output: true` prompt exists;
 - the user did not ask to skip testing.
 
 Otherwise skip it, say why, and tell the user to re-test once they have samples.
@@ -62,12 +61,10 @@ Otherwise skip it, say why, and tell the user to re-test once they have samples.
 
 ## Revision loop (max 3 rounds)
 
-1. All pass: done.
-2. Minor: find the prompt causing it, apply a targeted fix.
-3. Major: look for the pattern across failures, rewrite the affected prompts.
-4. Change only the prompts you fixed in `prompts.md` and keep their other lines. A new variable is a new H3 (**prompt-writer** Task 4).
-5. Re-run the test on 3 to 5 samples.
-6. After round 3 still failing: leave the best version saved, warn the user, and recommend a manual review.
+1. All pass: done. Minor: a targeted fix in the prompt causing it. Major: find the pattern across failures and rewrite the affected prompts.
+2. Change only the prompts you fixed in `prompts.md` and keep their other lines. A new variable is a new H3 (**prompt-writer** Task 4).
+3. Re-run the test on 3 to 5 samples.
+4. After round 3 still failing: leave the best version saved, warn the user, and recommend a manual review.
 
 Minor fixes (length limits, small wording) need no new approval. Changing data sources or restructuring variables does.
 
@@ -88,10 +85,7 @@ The same hand test checks the campaign's other prompts:
 | Prospect | Variable | Output (short) | Eval |
 |---------|----------|---------------------|------|
 | ... | Subject Line | "..." | pass/fail |
-| ... | First Line | "..." | pass/fail |
 
 **Issues / fixes applied**: ...
 **Next**: re-test | done | need your call
 ```
-
-When the user wants less, one line per round is enough: `Round 1: 3/5 pass, fixed subject length and first-line specificity`.
