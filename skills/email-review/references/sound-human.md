@@ -30,6 +30,7 @@ Hard limits:
 - **NEVER in:** the prospect's name, their company, the client's company, links, numbers, prices, or any offer claim. A typo'd name kills the email.
 - **No scrambled-letter fake typos** ("teh", "recieve"): they distract. Dropped punctuation and casual shorthand beat misspelled words.
 - Don't add them mechanically: write fast and casual, then keep the natural roughness.
+- An email in a copy style (`references/copy-styles.md`) follows that style's own limits instead. Names, companies, links, numbers and prices stay exact in all of them.
 
 ## AI-tell lexicon (REJECT on sight)
 

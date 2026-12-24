@@ -30,6 +30,7 @@ Small tests inside one campaign that refine HOW it is executed: subject format, 
 | **Tone** | Formality | Casual: "Hey", conversational | Professional: "Hi", polished |
 | | Confidence | Humble: "We might be able to help..." | Assertive: "We've helped 30 companies..." |
 | | Personality | Matter-of-fact: standard copy | Playful: humor, creative elements |
+| **Copy style** | The whole look (see Copy style tests) | The usual style | The same emails, all lowercase, iPhone or two-liner |
 | **Timing** | Delay pattern | Short: 2-2-3 days between emails | Long: 3-4-5 days between emails |
 | | Sequence length | 4 emails | 5 emails |
 
@@ -82,6 +83,16 @@ Propose **1 test** only when every answer is yes; otherwise skip tests:
 3. **It is not the client's first campaign,** which sets the baseline.
 4. **The segment reaches the sample** (see Sample Size): contacts at least 2 × the sends per variant the test needs. Fewer: skip tests, because the test can only come back inconclusive, or crown noise.
 5. **There is a clear hypothesis with reasoning.** "Let's just try something" is not one.
+
+## Copy style tests
+
+The same emails in two styles (`references/copy-styles.md`): the offer, facts and ask do not change, only how the email looks. The style is the one variable of this test, so the length, tone, sign-off and PS a style changes count as one change, and so do the restyled per-lead lines. That replaces "What Stays Constant" and "More than one variable" below for this test only.
+
+- **Variant A is the usual style. Variant B is one of three:** `lowercase`, `iphone` or `two_liner`. Pick the one closest to how this reader's peers write, and say why.
+- **Write B on every email of the sequence.** A lead keeps one variant from the first email to the last only when every email has the same number of variants.
+- **B's per-lead lines are A's, rewritten in the style,** never new ones, in variables of their own: "Lines the AI writes per lead" in `references/copy-styles.md`. The subject too, in `lowercase`.
+- **Name the steps exactly** `{title} - Usual` for A and `{title} - Lowercase`, `{title} - iPhone` or `{title} - Two-liner` for B (25 characters at most, so keep the title short).
+- **The sample can come from several campaigns:** one segment does not have to reach it. Compare A and B inside each segment, add up the differences of all your campaigns that test the same style, by those step names, and read them when the total reaches the sample.
 
 ## Integration with Downstream Skills
 

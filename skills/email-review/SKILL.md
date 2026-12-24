@@ -23,10 +23,17 @@ Loop with **email-copywriting** until the copy passes, at most 3 rounds; after t
 - [`references/extra-info.md`](references/extra-info.md) - exercises, tips, common mistakes
 - [`references/spam-words.md`](references/spam-words.md) - NEVER/HIGH/MEDIUM tiers, budget rule, safe alternatives
 - [`references/sound-human.md`](references/sound-human.md) - AI-tell lexicon and structures, Voice Card spec
+- [`references/copy-styles.md`](references/copy-styles.md) - the copy styles, when the strategy or a variant's name has one
 - [`references/gold-standard.md`](references/gold-standard.md) - the 9/10 bar
 - [`references/copy-craft.md`](references/copy-craft.md) - start-with-them, pain math, so-what chain, proof lines
 - [`references/lead-variables.md`](references/lead-variables.md) - every lead variable, and which ones are safe in copy
 - [`references/review-template.md`](references/review-template.md) - review layout for a conversation
+
+## Copy style (read before the checklists)
+
+An email in a copy style (`**Copy style:**` in the strategy, or a variant named after one, such as `Offer - iPhone`) is judged against that style in [`references/copy-styles.md`](references/copy-styles.md). The style's rules replace the ones below for the word bands, the 40-word floor, the greeting, the signature block, the PS (where, and on how many emails), contractions, paragraphs, bullets, staccato lines, imperfections, how the first line opens and how long it is, and the proof in a two-liner. Do not reject, flag, score down or "correct" what the style asks for. Everything else below holds in every style: truth, the offer and its ask, spam words, links, variables, events, and exact names, companies, numbers, prices and links. REJECT an email that is not in its style, a per-lead line that is not, and "Sent from my iPhone" without the client's yes in the strategy.
+
+In a copy style test, REJECT a Variant B that says, promises or asks for something Variant A does not. A short style may leave things out.
 
 ## Checklist 1: Lint contract (HARD - the same list email-copywriting checks)
 
