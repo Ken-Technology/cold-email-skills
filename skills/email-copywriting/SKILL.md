@@ -159,9 +159,10 @@ Rewrite any sentence that cannot start with them, their team, their initiative, 
 - When the user's sending tool has no signature, write a two-line block with sender variables instead:
   ```
   Best,
-  {sender_first_name} {sender_last_name} - Founder at [Client Company](https://client-site.example)
+  {sender_first_name} {sender_last_name} - [Client Company](https://client-site.example)
   ```
-  Signoff by reader: `Best regards,` for enterprise, finance and legal; `Best,` or `Cheers,` for SaaS and technical buyers; `Cheers,` for startups and creative teams (`Regards,` also works). The title, company name and URL are literal client values from context; the sender variables resolve to the sending mailbox at launch.
+  Signoff by reader: `Best regards,` for enterprise, finance and legal; `Best,` or `Cheers,` for SaaS and technical buyers; `Cheers,` for startups and creative teams (`Regards,` also works). The company name and URL are literal client values from context; the sender variables resolve to the sending mailbox at launch.
+- **No title unless it is stated:** a campaign sends from many people's inboxes, so the signature names no job title. Put one before the company (`- <their title> at [Client Company](...)`) only when the plan, the sender's own profile or approved company context states it for the person who sends. A title the context gives someone else, the founder included, is not the sender's. In copy for one named person who sends it all, use that person's own stated title.
 - **Company name as a link:** in the two-line block, link the client company to its root domain (deep link when it fits better). That link is the email's one link, so write the name plain in an email whose CTA needs a link.
 - Placement: after the CTA. A PS variable goes on its own line after the signature. No taglines, phone numbers, proof lines, or extra sender variables.
 
