@@ -41,7 +41,7 @@ AI variables fill with details from the prospect's LinkedIn or website, and the 
 3. **Length (word bands):** static body (prose + CTA, excluding the greeting, the `{{...}}` AI-variable lines, and the signature block): Email 1 50-80 words, follow-ups 30-60. Over the band = fail, except one value-stack email per sequence (~100 words as a numbered list of real numbers). Punchy, not staccato. Separately, the lint counts the whole body (greeting through signature and PS) and needs 40-180 words.
 4. **Mobile-friendly:** short lines, scannable, lots of spaces
 5. **2-6 emails** in the sequence (default 3)
-6. **Spelling and grammar:** names, companies, links, numbers, and offer claims must be perfect. Do NOT fail the copy for 1-2 deliberate casual imperfections per sequence (a lowercase start, a missing comma, shorthand like "btw"/"thats"): that is intended human voice (`references/sound-human.md`). Fail only misplaced or excessive ones.
+6. **Spelling and grammar:** names, companies, links, numbers, and offer claims must be perfect. Do NOT fail the copy for 1-2 deliberate casual imperfections per sequence (a lowercase start, a missing comma, shorthand like "btw"/"thats"): that is intended human voice (`references/sound-human.md`). Fail only misplaced or excessive ones. A copy style (`references/copy-styles.md`) sets its own limits for length, layout, signature and imperfections.
 
 ## Questions to Ask Yourself
 

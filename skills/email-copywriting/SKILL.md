@@ -71,6 +71,8 @@ Check every email against this list before you write the file; fix a failing ema
 - [ ] Skim [`references/spam-words.md`](references/spam-words.md), [`references/sound-human.md`](references/sound-human.md) and [`references/copy-craft.md`](references/copy-craft.md)
 - [ ] While drafting: [`references/email-copywriting-tactics.md`](references/email-copywriting-tactics.md) (hooks, body, CTAs, signatures, PS lines) and [`references/copywriting-guide.md`](references/copywriting-guide.md) (funnel types with word ranges and tone)
 
+- [ ] When the user or the strategy names a copy style (all lowercase, iPhone, two-liner, questions and answers, TL;DR, receipts, voice note, offer in the PS, formal letter): [`references/copy-styles.md`](references/copy-styles.md)
+
 ### Task 2: Check for A/B tests
 - [ ] Look for `### Sequence Tests` in the segment's strategy (`## Strategy - <segment name>`): which emails get variants and what varies. When the caller asks for one body per step, write no variants.
 
@@ -128,6 +130,9 @@ Full tiers, structural triggers and safe alternatives: [`references/spam-words.m
 - **MEDIUM tier = max 1-2 per email** (cost, price, offer, deal, opportunity, ROI...); never two from one cluster in a sentence.
 - **Subjects: zero spam words, no `$` / `%` / stacked numbers.**
 - **Never make an offer claim that is not true.** No "no card needed" when a card is required; no implied unlimited trial. Never invent a price, a time, an offer, a case study or a metric: each one comes from the client's own material (company context, research, notes), or it stays out.
+
+### Copy style (only when the user or the strategy names one)
+[`references/copy-styles.md`](references/copy-styles.md) has the rules and an example for each style. A style replaces the word bands, the 40-word floor, the greeting, the signature block, the PS (where, and on how many emails), contractions, the paragraph rules, the limit on imperfections and the first line's form with its own. Every other rule here holds in every style, and so do exact names, numbers and links. Write the per-lead lines in the style too. Never pick a style by yourself: without one, write the usual style.
 
 ### Voice: the ICP's language (MANDATORY)
 - Write a **6-line ICP Voice Card** before drafting: who reads it, 5-8 terms they use daily, 3-5 outsider phrases, peer formality, sender persona, the proof they believe. A founder voice profile in client notes overrides the generic persona.
@@ -222,6 +227,7 @@ Match proof to the prospect's vertical (no consumer brands for B2B SaaS). If no 
 - Variant labels: `Variant A (With PS)`, `Variant B (No PS)` - always the word `Variant`, never `Version`. Step name = `{title}` or `{title} - {variant desc}`, **25 characters max** (`Offer - With PS`, `Bump - Short`).
 - Variants A-D share one step and its wait days.
 - Every variant is a prospect-facing arm that sends, so write variants only when the strategy defines a test. Test the offer variable (metric, angle, guarantee, pain), not wording. Variants are fine on follow-ups too; unaffected emails stay single-variant. Add short test notes: metric, hypothesis, difference.
+- A copy style test is the one exception: it tests only how the email looks, on every email (Copy style tests in [`references/sequence-tests-guide.md`](references/sequence-tests-guide.md)).
 - Chat draft layout: `## Email N: {title}`, `### Variant A (desc)` when testing, then `**Subject**:`, body, signature, optional PS.
 
 ## Write the file (after approval)
