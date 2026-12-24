@@ -115,10 +115,10 @@ Follow the strategy's CTA approach when it names one.
 **Format:**
 ```markdown
 Cheers,
-{sender_first_name} {sender_last_name} - Founder at [Acme](https://acme.com)
+{sender_first_name} {sender_last_name} - [Acme](https://acme.com)
 ```
 
-The title and company name are literal client values from context, not sender variables.
+The company name is a literal client value from context, not a sender variable. Add the sender's job title before it (`- <their title> at [Acme](https://acme.com)`) only when the plan, the sender's own profile or approved company context states it for the person who sends.
 
 **Company name as a link (DEFAULT in the two-line block):** link the client company name in the signature. That link is the email's one link (at most 1 link per email). In an email whose CTA already carries a link, write the company name plain.
 

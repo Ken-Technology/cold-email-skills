@@ -58,7 +58,7 @@ When the sending tool has no signature variable, use the explicit two-line formu
 
 ```markdown
 Best,
-{sender_first_name} {sender_last_name} - Founder at [Acme](https://acme.com)
+{sender_first_name} {sender_last_name} - [Acme](https://acme.com)
 ```
 
 **Company name link (DEFAULT in the two-line block):** link the client company name to its root domain homepage, or a deep link when it fits the campaign better. It is the email's one link; in an email whose CTA already carries a link, write the company name plain.
