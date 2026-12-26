@@ -120,7 +120,7 @@ A recruiting campaign fills one role. Take the role from the user: the title, th
 - Audience: the people who could do the job, described by what a profile shows. Write the filters for them with **search-strategy**.
 - Qualification: the role's must-haves, written with **qualification**. Nice-to-haves never disqualify.
 - Segments: angles for why someone would move, as in the segmentation stage's Recruiting campaigns section.
-- Channels: by default LinkedIn first (a connection request with a short note, then a message that goes as InMail when they did not connect), then work email only when LinkedIn did not reach them. Plan the email steps as that fallback: every email must make sense to someone who never saw the LinkedIn messages. When the user asks for one channel, plan that channel only: email only means work email steps and no LinkedIn steps, LinkedIn only means the LinkedIn steps and no email.
+- Channels: by default LinkedIn first (a connection request with a short note, then a message once they connect), then work email only when LinkedIn did not reach them. Plan the email steps as that fallback: every email must make sense to someone who never saw the LinkedIn messages. When the user asks for one channel, plan that channel only: email only means work email steps and no LinkedIn steps, LinkedIn only means the LinkedIn steps and no email.
 - Size: a candidate count the user gives ("up to 25 candidates") caps what is sourced, so an audience larger than the count is fine: never narrow the audience, or a place the user named, to fit it.
 - Never plan on age, gender, race, religion, disability, family status or nationality.
 - Never plan a sales campaign for a role.
