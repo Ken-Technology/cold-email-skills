@@ -33,7 +33,7 @@ Never mix A/B arms with criteria segments in one campaign.
 ## The Default Segment
 
 - Every campaign has a Default segment, and its folder is always `0 - default/`. Never rename it.
-- Default catches every qualified lead that fits no other segment, plus any lead the assigner is not confident about.
+- Default catches every qualified lead that fits no other segment, plus any lead that only partly fits one or has too little data to tell.
 - Its description is the short general audience description: persona + org type only (e.g. "Financial advisors at independent advisory practices"). No criteria, filters, headcount, geography, value prop, or "doesn't fit the above" wording.
 - Default gets its own sequence like any other segment. Leads that fall through still receive email.
 
@@ -48,7 +48,7 @@ Never mix A/B arms with criteria segments in one campaign.
 ## How the User Runs the Assignment (AI mode)
 
 - One choice question per lead. Each AI segment is an option, with its description as the option text. Default is listed last as the catch-all. Manual segments are not options: their filters run in the list tool first, and only the leads left over go to the AI.
-- The AI also gets the audience description from `qualification.md`, and answers with the segment name, a confidence from 0 to 1 and a one-line reason. Confidence of 0.6 or more keeps the chosen segment; anything lower, or an answer that names no segment, goes to Default.
+- The AI also gets the audience description from `qualification.md`, and answers with the segment name and a one-line reason. Tell it to name a segment only when the lead clearly meets every part of its description, and to answer Default when the match is partial, guessed or the data is too thin. An answer that names no segment goes to Default.
 - Write that prompt into `segmentation.md` under `## Assignment Prompt`, ready to paste, with `{lead}` where the user puts one lead's profile and company data. Keep it short: the descriptions carry the judgment.
 
 ## Write the Files
