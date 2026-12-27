@@ -140,7 +140,7 @@ A campaign that is already sending is not a build: rewritten copy there is a new
 
 ## Recruiting campaigns
 
-A recruiting campaign fills one role instead of selling a product. The plan and segmentation stages have a Recruiting campaigns section, and so does any other stage skill that carries one: follow it at that stage.
+A campaign for a role fills that role instead of selling a product. The plan and segmentation stages have a Recruiting campaigns section, and so does any other stage skill that carries one: follow it at that stage.
 The offer is the role, the ask is a reply or a short call, LinkedIn goes first unless the user names one channel, and nothing is ever planned, segmented or written on age, gender, race, religion, disability, family status or nationality.
 
 ## Stop and hand off
